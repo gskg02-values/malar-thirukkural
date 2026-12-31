@@ -2348,7 +2348,919 @@ const PORUL_CHAPTERS_DATA = [
                     "When grazing trees and tranquil woodland groves are left unguarded until parasitic mistletoe overruns them, both pasture nourishment and calm contemplation fade away. If the guardian of the land fails to protect it, both the milk-yield of cows and the sacred scriptures of sages will diminish and fade."
             }
         ]
-    }
+    },
 
+    // ======================================================================
+    // CHAPTER 57: வெருவந்த செய்யாமை — அசோகப்பூ (Kurals 561–570)
+    // ======================================================================
+    {
+        chapterNumber: 57,                      // Automatically loads images/57.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "வெருவந்த செய்யாமை — அசோகப்பூ",
+        chapterTitle: "Absence of Terrorism (Not Causing Fear) – The Sita Ashoka Blossom",
+        flowerName: "The Sita Ashoka Blossom (அசோகப்பூ)",
+        tamilSummary:
+            "அசோகப்பூப் போலாய்ந்து மீளா வகையால் இசையக் கடிவதே கோன் என நிறுவி, நிலையோங்கு வாழ்வை நயந்து மலர்போல் வலியோங்கித் தண்மை விளைக்க என உணர்த்தி, பூவொவ்வா அஞ்சுவினை ஆற்றிடும் வன்கோலன் விரைந்து துஞ்சுதல் திண்ணம் என எச்சரித்து, பூவுலர மன்னன் கொடியன் எனப்பழிக்கும் அரசன் தன்வாழ்நாள் குன்றி விழும் எனக் காட்டி, சேரல் அரிதாய்க் கொடும்பார்வை மாநிதியம் பூவொவ்வாக் கார்கூளிக் காப்பெனத் தெளிவித்து, பூவாட வெப்புரையன் ஈரமிலான் மாவளமும் அப்பொழுதே நில்லாது போம் எனச் சுட்டி, இதமிலாச் சொல்லும் மிகைவதையும் கோமான் மதவலி பூவரியும் வாளென வரையறுத்து, குழுவொடு பூப்போல் கருதாத மன்னன் அழல்காயின் வளம் தேயும் என விழிப்பூட்டி, பொங்கும்போர் நாளில் இலைக்காப்பாய் முன்னரண்கள் அங்கமைக்கான் அஞ்சி அறும் எனத் தேற்றி, அறிவிலார் கூட்டும் கொடுமாட்சி அன்றி பூமண் சுமை பிறிதின்றாம் என நிறைவுசெய்யும் அசோகப்பூவின் வாழ்வியல் — அச்சமூட்டும் கடுஞ்சொல்லும் மிகைத்தண்டனையும் ஆட்சியாளரையே அழிக்கும்; தண்மையான பார்வையும் அளவான திருத்தமும் முன்காப்பு அரணுமே நிலைத்த பெருமையின் அடிப்படை என்பதைக் குறள்கள் 561–570 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified cauliflorous, chromatic, and canopy-shielding designs of the Sita Ashoka Blossom, Chapter 57 reveals that fear-based authority destroys itself while measured kindness builds enduring strength. True kingship investigates fairly and applies proportionate discipline so faults do not recur (561); those seeking lasting prosperity show firm deterrence yet deliver gentle correction (562); a harsh-sceptred ruler committing terrifying acts swiftly and certainly perishes (563); earning the bitter outcry \"Our king is cruel!\" shortens a ruler's own days and brings downfall (564); vast wealth behind an unapproachable, forbidding gaze is like treasure guarded by a dark goblin (565); harsh words and a gaze devoid of compassion cause vast wealth to vanish on the spot (566); unkind speech and excessive punishment act like a blade slicing away a sovereign's conquering might (567); a ruler who refuses to deliberate with his council and flares in wrath watches his wealth steadily dwindle (568); failing to build defenses beforehand leaves a ruler terrified and broken when war surges (569); and apart from cruel rule that gathers the ignorant around itself, there is no heavier burden upon this blossoming earth (570).",
+        architecturalArc: [
+            {
+                range: "561–563",
+                phase: "Measured Firmness",
+                traits: "Graduated yellow-to-scarlet medicinal bloom • Fiery deterrent silhouette with thornless silky touch • Sorrow-banishing grace vs. swift doom of terror"
+            },
+            {
+                range: "564–566",
+                phase: "Approachable Kindness",
+                traits: "Wilting floral realm under harsh cry • Eye-level welcoming cauliflorous cluster vs. goblin-guarded hoard • Cooling shade vs. scalding speech"
+            },
+            {
+                range: "567–569",
+                phase: "Restraint & Forethought",
+                traits: "Blade severing delicate bloom-cluster • Cooperative multi-floret dome vs. solitary wrath • Broad drooping evergreen leaf-canopy built before storms"
+            },
+            {
+                range: "570",
+                phase: "Earth's True Burden",
+                traits: "Serene Ashoka grove resting lightly on soil vs. cruel rule binding the ignorant as Earth's sole dead weight"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Coercion and fear never sustain living systems—harsh extraction, toxic overreaction, and short-sighted dominance erode the very resilience they claim to secure. Just as the Sita Ashoka tree balances striking visual presence with thornless gentleness, shelters its clusters beneath proactive evergreen foliage, and heals sorrow without wounding a single creature, human leadership endures only when strength is expressed through calm foresight, approachable grace, and measured justice.",
+        kurals: [
+            {
+                kuralNumber: 561,
+                line1: "அசோகப்பூப் போலாய்ந்து மீளா வகையால்",
+                line2: "இசையக் கடிவதே கோன்.",
+                tamilPorul:
+                    "துயர்நீக்கும் மருத்துவத் தண்மையோடு குற்றமற்ற அளவறிந்து பொன்மஞ்சளிலிருந்து செந்நிறமாய்க் கனிந்து மலரும் அசோகப்பூவைப் போல, நிகழ்ந்த பிழையை நடுநிலையில் கூர்ந்து ஆய்ந்து, அப்பிழை மீண்டும் மீளாத வகையால் குற்றத்திற்கு இசையத் தக்க அளவில் கடிந்து திருத்துவதே மெய்யான கோனின் ஆட்சியாகும்.",
+                meaning:
+                    "Ripening smoothly in measured harmony from soft golden-yellow into soothing coral-crimson to heal distress without thorns, the Sita Ashoka blossom models balanced correction. Examining a fault fairly and administering proportionate discipline so that the wrong never recurs—that alone is true kingship."
+            },
+            {
+                kuralNumber: 562,
+                line1: "வலியோங்கித் தண்மை விளைக்க மலர்போல்",
+                line2: "நிலையோங்கு வாழ்வை நயந்து.",
+                tamilPorul:
+                    "தொலைவிலிருந்து பார்க்கையில் செந்தழல் போல் வலியோங்கித் தோன்றி, அருகில் சென்றால் முள்ளின்றிப் பட்டுப்போல் தண்மை விளைக்கும் அசோக மலரைப் போல, நிலையோங்கு வளமான வாழ்வு தம்மை விட்டு நீங்காமல் நிலைப்பதை நயந்து விரும்புவோர், கண்டிக்கும்போது கடுமையாய்த் தோன்ற ஓங்கி, தண்டிக்கும்போது தண்மை விளைக்க வேண்டும்.",
+                meaning:
+                    "Rising like a fierce blaze of crimson flame from afar yet revealing thornless, cooling silk up close, the Ashoka blossom balances deterrence with mercy. Those who desire an enduring, elevated life of prosperity should raise the rod sternly in show while delivering cooling gentleness in action."
+            },
+            {
+                kuralNumber: 563,
+                line1: "அஞ்சுவினை ஆற்றிடும் பூவொவ்வா வன்கோலன்",
+                line2: "துஞ்சுதல் திண்ணம் விரைந்து.",
+                tamilPorul:
+                    "துயரமும் அச்சமும் போக்கும் அசோகப்பூவின் மென்மையான இயல்பிற்கு ஒவ்வாமல், குடிமக்கள் நடுங்கி அஞ்சுவினைகளைத் தொடர்ந்து ஆற்றிடும் கொடிய வன்கோலன், தன் ஆட்சியும் வாழ்வும் அழிந்து துஞ்சுதல் மிக விரைந்து நிகழ்வது திண்ணமாகும்.",
+                meaning:
+                    "Opposite in nature to the sorrow-banishing Ashoka blossom that welcomes all beings without dread, a harsh-sceptred ruler who continually commits terrifying deeds that frighten his citizens will swiftly and certainly perish."
+            },
+            {
+                kuralNumber: 564,
+                line1: "மன்னன் கொடியன் எனப்பழிக்கும் பூவுலர",
+                line2: "தன்வாழ்நாள் குன்றி விழும்.",
+                tamilPorul:
+                    "அசோகச் சோலைபோல் குளிர்ச்சி தர வேண்டிய நாட்டின் பூவளம் உலர்ந்து வாடுமாறு, \"எம் மன்னன் கொடியன்!\" என்று குடிமக்கள் கசந்து பழிக்கும் பழிச்சொல்லுக்கு ஆளான அரசன், தன் வாழ்நாள் விரைவில் குன்றி அழிந்து வீழ்வான்.",
+                meaning:
+                    "Causing the blooming serenity of his realm to wilt until citizens cry out in bitter reproach, \"Our king is cruel!\", a ruler burdened by such condemnation will see his own lifespan shrink swiftly and collapse."
+            },
+            {
+                kuralNumber: 565,
+                line1: "சேரல் அரிதாய்க் கொடும்பார்வை மாநிதியம்",
+                line2: "கார்கூளி பூவொவ்வாக் காப்பு.",
+                tamilPorul:
+                    "கிளையோடு எளிய உயரத்தில் மலர்ந்து அனைவரையும் இனிதே வரவேற்கும் அசோகப்பூவின் இயல்பிற்கு ஒவ்வாமல், எவரும் அணுகிச் சேரல் அரிதாயும் கடுத்த கொடும்பார்வையோடும் வாழ்பவனின் மாநிதியம், எவரும் நெருங்க அஞ்சும் கார்கூளி காத்திருக்கும் புதையல் காப்பிற்கு ஒப்பாகும்.",
+                meaning:
+                    "Unlike the approachable Sita Ashoka blooming gently at eye level to invite birds and travelers near, the vast treasury of one who is hard to access and wears a fierce, forbidding gaze is nothing more than a hoard guarded by a dark goblin—kept away from every living joy."
+            },
+            {
+                kuralNumber: 566,
+                line1: "வெப்புரையன் ஈரமிலான் பூவாட மாவளமும்",
+                line2: "அப்பொழுதே நில்லாது போம்.",
+                tamilPorul:
+                    "துயர்தீர்க்கும் அசோகப்பூவின் குளிர்நிழல் வாடும்படி, சுடும் வெப்புரையனாகவும் பார்வையில் கருணை ஈரமிலனாகவும் ஆளும் அரசனின் மாவளமும், நெடுங்காலம் நிலைக்காமல் அப்பொழுதே நில்லாது போம்.",
+                meaning:
+                    "Making the comforting floral realm wither under harsh words and an unkind gaze devoid of tender mercy, a ruler who speaks scaldingly without compassion will see his vast wealth fail to endure and vanish on the very spot."
+            },
+            {
+                kuralNumber: 567,
+                line1: "இதமிலாச் சொல்லும் மிகைவதையும் கோமான்",
+                line2: "மதவலி பூவரியும் வாள்.",
+                tamilPorul:
+                    "மென்மையான அசோகப்பூங்கொத்தை அரிந்து சிதைக்கும் கூரிய வாளைப் போல, பிறர் நெஞ்சுக்கு இதமிலாச் சொல்லும் அளவு கடந்த மிகைவதையும், கோமானின் பகைவெல்லும் மதவலியை அரிந்து தேய்க்கும் வாளாகும்.",
+                meaning:
+                    "Just as a harsh steel blade slices down a delicate Ashoka blossom-cluster instead of letting its healing shade endure, unkind speech and excessive punishment act as the cutting blade that wears away a sovereign's conquering strength."
+            },
+            {
+                kuralNumber: 568,
+                line1: "குழுவொடு பூப்போல் கருதாத மன்னன்",
+                line2: "அழல்காயின் தேயும் வளம்.",
+                tamilPorul:
+                    "பல சிறுமலர்கள் ஒரே கொத்தில் குழுவொடு இணைந்து அமைதியாகப் பொலியும் அசோகப்பூவைப் போல, தன் அமைச்சர்க் குழுவொடு கூடி ஆய்ந்து கருதாத மன்னன், அழல்காயும் கடும் சினங்கொண்டு பொங்கினால் அவனது வளம் நாள்தோறும் தேயும்.",
+                meaning:
+                    "Unlike the Sita Ashoka dome where dozens of luminous florets unite calmly in one cooperative cluster, a king who refuses to deliberate alongside his council of ministers and instead flares with fiery wrath will watch his prosperity steadily dwindle away."
+            },
+            {
+                kuralNumber: 569,
+                line1: "பொங்கும்போர் நாளில் இலைக்காப்பாய் முன்னரண்கள்",
+                line2: "அங்கமைக்கான் அஞ்சி அறும்.",
+                tamilPorul:
+                    "கோடை வெம்மையும் புயலும் வருமுன்னரே அடர்ந்த பசுமை இலைக்காப்பால் தன் பூங்கொத்துகளைப் பாதுகாத்துக்கொள்ளும் அசோக மரத்தைப் போல, பொங்கும்போர் வரும் நாளில் தற்காப்பிற்கான முன்னரண்களை முன்பே அங்கமைக்காத மன்னன், போர் வந்தபோது அஞ்சி நிலைகுலைந்து அறுவான்.",
+                meaning:
+                    "Shielding its tender clusters beforehand beneath a broad, drooping evergreen leaf-canopy before scorching winds arrive, the Ashoka tree models proactive defense. A ruler who fails to build protective strongholds ahead of surging war will be gripped by terror when conflict strikes and perish abruptly."
+            },
+            {
+                kuralNumber: 570,
+                line1: "அறிவிலார் கூட்டும் கொடுமாட்சி அன்றி",
+                line2: "பிறிதின்றாம் பூமண் சுமை.",
+                tamilPorul:
+                    "அசோகப்பூப் பூக்கும் வளமான பூமண்ணில் அமைதியும் அறிவும் தழைப்பதற்கு மாறாக, நன்னெறி அறியாத அறிவிலாரைத் தன்னோடு கூட்டும் கொடுமாட்சியே அன்றி, இப்பூமண்ணுக்குச் சுமையானது பிறிது ஒன்றும் இன்றாம்.",
+                meaning:
+                    "In stark contrast to the serene Ashoka grove that shelters gentle life lightly upon the soil, cruel rule gathers and binds the ignorant around itself—and apart from that oppressive rule, there is no other burden weighing down this blossoming earth."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 58: கண்ணோட்டம் — புன்னைப்பூ (Kurals 571–580)
+    // ======================================================================
+    {
+        chapterNumber: 58,                      // Automatically loads images/58.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "கண்ணோட்டம் — புன்னைப்பூ",
+        chapterTitle: "Benignity (Graciousness) – The Alexandrian Laurel Blossom",
+        flowerName: "The Alexandrian Laurel Blossom (புன்னைப்பூ)",
+        tamilSummary:
+            "புன்னைப்பூப் போலும் கனிநோக்காம் பேரழகால் இப்பாரின் வாழ்வு மன்னிடும் என நிறுவி, வள்ளிய பூப்போலும் தண்ணோக்கே மண்நெறி கொள்ளார் இருப்பே சுமையென உணர்த்தி, பாவின் இசைவின்றேல் குழலேதாம் பூவார் ஈரமில் நோக்கில் விழியேதாம் எனத் தெளிவித்து, நாலிதழ்ப் பூப்போல் நிறைந்திருக்கும் பார்வையும் சாலவும் அன்பிலாக்கால் என்ன பயன் என வினவி, இதழ்தாதாய் நோக்கிற்கோர் தண்மை கலனாம் அதுவின்றேல் ஊறெனக் கொள்க எனக் காட்டி, பூவொவ்வா நிறைவிழி கூடியும் ஈரார் வறண்ட தரைத்தறி நேர் என எச்சரித்து, தண்ணோக்கம் நீத்தோர் விழியற்றோர் நோக்குடையோர் பூப்போல் தண்ணோக்கம் விடார் என முழங்கி, செயல்கெடா வாறே மலர்போல் கனிவோர் உயர்ஞாலம் முற்றும் தமதென உறுதியளித்து, வருத்திடும் தீயார்பால் பூப்போலத் தாங்கிப் பரிந்திடும் சால்பே உயர்வு என உயர்த்தி, நச்சூட்டக் காணினும் பூப்போல் நுகர்ந்தேற்பார் மெச்சிய சீர்மை உளர் என நிறைவுசெய்யும் புன்னைப்பூவின் வாழ்வியல் — கடமையைச் சிதைக்காமல் காட்டும் கனிவும், தீங்கையும் பொறுத்துத் தாங்கும் பண்பும், அமைதியான பரிவுநோக்குமே வாழ்வின் மெய்யான அழகும் ஆளுமையின் சிகரமும் என்பதைக் குறள்கள் 571–580 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified coastal, thornless, and healing-balm designs of the Alexandrian Laurel Blossom, Chapter 58 defines graciousness not as weak indulgence, but as the calm radiance holding human civilization together. The earth's life endures through the surpassing beauty of kindly gaze (571); worldly order rests upon benignity, without which mere existence becomes a burden (572); eyes without tenderness are as pointless as a flute out of harmony with song (573); eyes appearing complete yet lacking measured love achieve nothing (574); tenderness adorns the eye like golden stamens inside white petals—without it, eyes are mere raw sores (575); those who have eyes yet never soften in grace resemble withered wooden posts fixed in dry soil (576); the ungracious are truly eyeless, while true seers never forsake graciousness (577); the whole lofty earth belongs rightfully to those who soften graciously without ruining their duty (578); bearing patiently with harm-doers and responding with compassion stands as supreme nobility (579); and those holding praiseworthy refinement calmly receive and absorb even poison poured before their eyes (580).",
+        architecturalArc: [
+            {
+                range: "571–573",
+                phase: "Living Order & Harmony",
+                traits: "Thornless coastal bloom sustaining shade • Generous floral wealth vs. dead ballast • Fragrance-and-form harmony mirroring flute & song"
+            },
+            {
+                range: "574–576",
+                phase: "Ornament vs. Dead Wood",
+                traits: "Weathered buds vs. open measured grace • Golden-tipped stamen crown as eye's jewel • Living swaying bloom vs. withered ground-post"
+            },
+            {
+                range: "577–579",
+                phase: "Sight, Duty & Patience",
+                traits: "Twin தண்ணோக்கம் axiom of true sight • Nectar sharing with rosy ovary safeguarded • Enduring salt winds & outer spots with calm warmth"
+            },
+            {
+                range: "580",
+                phase: "Refined Endurance",
+                traits: "Absorbing harshness and raw bitterness to yield soothing healing oil—calmly enduring even poison poured in plain sight"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Ecosystems survive harsh seasons not by bristling with endless retaliation, but by absorbing shock, staying soft at the core, and turning raw environmental stress into renewal for neighbors. Just as the coastal Punnai endures salt spray and weathered outer buds patiently while blooming in spotless white grace and yielding soothing oil without a single thorn, human governance and community endure when justice is anchored in calm benignity, balanced duty, and patient compassion.",
+        kurals: [
+            {
+                kuralNumber: 571,
+                line1: "புன்னைப்பூப் போலும் கனிநோக்காம் பேரழகால்",
+                line2: "மன்னிடும் இப்பாரின் வாழ்வு.",
+                tamilPorul:
+                    "முள்ளின்றித் தூய வெண்ணிதழ்களும் பொன்தாதும் கொண்டு கடற்கரைக் காற்றிலும் அமைதியாகப் பூத்துக் குளிர்நிழல் வழங்கும் புன்னைப்பூவைப் போல, உள்ளத்தைக் குளிர்விக்கும் கனிநோக்காம் (கண்ணோட்டமாம்) மிக உயர்ந்த பேரழகினாலேயே இப்பாரிலுள்ள உயிர்களின் வாழ்வு அழியாது நிலைத்து மன்னிடும்.",
+                meaning:
+                    "Unfolding thornless snow-white petals crowned with golden-tipped stamens to shed soothing fragrance and cool shade along salty shores, the Alexandrian Laurel blossom embodies enduring grace. It is by the surpassing loveliness of kindly gaze (benignity) resembling this Punnai bloom that life on this earth abides."
+            },
+            {
+                kuralNumber: 572,
+                line1: "வள்ளிய பூப்போலும் தண்ணோக்கே மண்நெறி",
+                line2: "கொள்ளார் இருப்பே சுமை.",
+                tamilPorul:
+                    "நொய்ய மண்ணிலும் குளிர்நிழலும் நறுமணமும் வாரி வழங்கித் தழைக்கும் வள்ளிய புன்னைப்பூவைப் போலத் திகழும் தண்ணோக்கே (கண்ணோட்டமே) இம்மண்ணின் இயல்பான நன்னெறியாகும்; அத்தகு தண்ணோக்கைக் கொள்ளாதவர்களின் இருப்பே இப்புவிக்கு வெறும் சுமையாகும்.",
+                meaning:
+                    "Enriching coastal sands generously with cooling shade, sweet scent, and healing oil, the bountiful Punnai blossom sustains the world around it. Gracious, cooling benignity resembling this blossom forms the true order of earthly life; for those who refuse to hold it, mere existence stands as a burden."
+            },
+            {
+                kuralNumber: 573,
+                line1: "குழலேதாம் பாவின் இசைவின்றேல் பூவார்",
+                line2: "விழியேதாம் ஈரமில் நோக்கு.",
+                tamilPorul:
+                    "பாடப்படும் பாவின் ஓசையோடு பொருந்தி ஒலிக்காத இசைவின்றேல் குழலினால் பயன் ஏதாம்? அதுபோல, நறுமணமும் பொலிவும் இசைந்த புன்னைப்பூவைப் போலப் பொலியும் விழியானாலும், அன்பான ஈரமில்லாத நோக்காக இருப்பின் அவ்விழியினால் பயன் ஏதாம்?",
+                meaning:
+                    "What worth has a flute if it lacks harmony with the verse of a song? Likewise, even as the Punnai blossom unites radiant form with gentle fragrance, what worth has a bloom-bright eye if its gaze carries no tender grace?"
+            },
+            {
+                kuralNumber: 574,
+                line1: "நாலிதழ்ப் பூப்போல் நிறைந்திருக்கும் பார்வையென்",
+                line2: "சாலவும் அன்பிலாக் கால்.",
+                tamilPorul:
+                    "தூய நான்கிதழ் கொண்ட புன்னைப்பூப் போலப் புறத்தே முழுமையாக நிறைந்திருக்கும் பார்வையாலும் (கண்களாலும்), உள்ளத்தில் தகுந்த அளவோடு கூடிய சாலவும் அன்பு இல்லாத காலத்து என்ன பயன் உண்டு?",
+                meaning:
+                    "Even like a tight four-petaled bud appearing full on the stem before opening its fragrance, what do eyes that seem full and complete like the four-petaled blossom achieve when there is no measured tenderness within?"
+            },
+            {
+                kuralNumber: 575,
+                line1: "இதழ்தாதாய் நோக்கிற்கோர் தண்மை கலனாம்",
+                line2: "அதுவின்றேல் ஊறெனக் கொள்.",
+                tamilPorul:
+                    "தூய வெண்ணிதழின் நடுவே பொன்தாது வட்டம் ஒளிர்வது போல, கண்களாகிய நோக்கிற்குக் குளிர்ந்த தண்மையே சிறந்த அணிகலனாம்; அத்தண்மை இல்லையாயின் அக்கண்களை அழகல்லாத வெறும் புண்ணாகிய ஊறெனக் கொள்க.",
+                meaning:
+                    "Just as the golden-tipped stamen crown gleams as the luminous jewel nestled inside four pure white petals, cool tenderness is the true ornament of the eye. Where that grace is absent, reckon the eyes as nothing more than a raw sore."
+            },
+            {
+                kuralNumber: 576,
+                line1: "நிறைவிழி கூடியும் பூவொவ்வா ஈரார்",
+                line2: "வறண்ட தரைத்தறி நேர்.",
+                tamilPorul:
+                    "உப்புக்காற்றில் அசைந்து உயிரோட்டமாய் மலரும் புன்னைப்பூவின் மென்மைக்கு ஒவ்வாமல், குறைவற்ற நிறைவிழி கூடியிருந்தும் பிறர்க்காக மனம் நெகிழ்ந்து ஈராதவர், தரையில் ஊன்றி நிற்கும் உயிரற்ற வறண்ட தரைத்தறிக்கு (மரக்கட்டைக்கு) நேர் ஆவர்.",
+                meaning:
+                    "Unlike the living Punnai blossom swaying gently in coastal breezes and offering cool nectar, those endowed with full eyes who never soften in gracious tenderness stand equal to a withered wooden post planted rigidly in dry ground."
+            },
+            {
+                kuralNumber: 577,
+                line1: "தண்ணோக்கம் நீத்தோர் விழியற்றோர் நோக்குடையோர்",
+                line2: "தண்ணோக்கம் பூப்போல் விடார்.",
+                tamilPorul:
+                    "கருணையாகிய தண்ணோக்கத்தைக் கைவிட்டவர் கண்கள் இருந்தும் விழியற்றவரே ஆவர்; மெய்யாகவே நோக்குடையவர்கள், தன் குளிர்ச்சியையும் நறுமணத்தையும் எப்போதும் விடாத புன்னைப்பூவைப் போல, அந்தத் தண்ணோக்கத்தை ஒருபோதும் கைவிடார்.",
+                meaning:
+                    "Those who forsake benignity are truly eyeless; and those who genuinely possess eyes—mirroring the Punnai blossom that never surrenders its soothing grace—never abandon benignity."
+            },
+            {
+                kuralNumber: 578,
+                line1: "செயல்கெடா வாறே மலர்போல் கனிவோர்",
+                line2: "உயர்ஞாலம் முற்றும் தமது.",
+                tamilPorul:
+                    "வண்டுகளுக்குத் தேனும் நிழலும் வழங்கிக் கனிந்தபோதும் தன் நடுச்சூல் சிதையாது கனிமலராய்த் தன் கடமையை நிறைவேற்றும் புன்னைமலரைப் போல, தம் செயலுக்கு எக்கேடும் கெடாதவாறே பிறரிடம் கனிந்து அருள்வார்க்கு, இந்த உயர்ஞாலம் முழுவதும் தமக்குரிய உரிமையாய் அமையும்.",
+                meaning:
+                    "Offering sweet nectar freely to visitors while safeguarding its rosy central ovary intact to complete its primary duty of ripening healing seeds, the Punnai blossom balances kindness with purpose. For those who soften graciously like this bloom without ruining their duty, the entire lofty earth belongs rightfully to them."
+            },
+            {
+                kuralNumber: 579,
+                line1: "வருத்திடும் தீயார்பால் பூப்போலத் தாங்கிப்",
+                line2: "பரிந்திடும் சால்பே உயர்வு.",
+                tamilPorul:
+                    "உப்புக்காற்றையும் மொட்டுகளின் மேல் படும் பழுப்புத் தழும்புகளையும் பொறுமையுடன் தாங்கிக்கொண்டு வெண்மலராய்ப் பூத்துக் குளிர்ச்சி தரும் புன்னைப்பூவைப் போல, தம்மை வருத்திடும் தீயோரிடத்திலும்கூடச் சினமின்றிப் பொறுமையுடன் தாங்கிப் பரிந்து அருளும் சால்பே எல்லாப் பண்பினும் உயர்வானதாகும்.",
+                meaning:
+                    "Bearing harsh coastal winds and weathered surface marks across its outer buds while continuing patiently to unfold spotless fragrant blooms, the Alexandrian Laurel turns endurance into warmth. Even toward those who inflict harm, bearing patiently like this blossom and showing tender compassion stands as the supreme nobility."
+            },
+            {
+                kuralNumber: 580,
+                line1: "நச்சூட்டக் காணினும் பூப்போல் நுகர்ந்தேற்பார்",
+                line2: "மெச்சிய சீர்மை உளர்.",
+                tamilPorul:
+                    "கசப்பும் நச்சுத்தன்மையும் கொண்ட தன் காய்வித்துச் சாற்றையும் புண் ஆற்றும் இனிய மருந்து எண்ணெயாக மாற்றி உலகுக்கு உதவும் புன்னைப்பூவைப் போல, பிறர் தமக்கு நச்சை ஊட்டுவதைக் கண்கூடாகக் காணினும் மனமுடைந்து கடியாமல் அதனையும் அமைதியாய் நுகர்ந்து ஏற்பாரே, சான்றோர் மெச்சிய உயர்ந்த சீர்மையை உடையவர் ஆவர்.",
+                meaning:
+                    "Absorbing bitter sea-brine and carrying raw kernel bitterness quietly without growing thorny—converting harshness into soothing medicinal oil—the Punnai models supreme composure. Even seeing poison poured before their very eyes, those endowed with praiseworthy refinement calmly receive and drink it like this blossom."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 59: ஒற்றாடல் — ஈஸ்வரமூலி / பெருமருந்துப் பூ (Kurals 581–590)
+    // ======================================================================
+    {
+        chapterNumber: 59,                      // Automatically loads images/59.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "ஒற்றாடல் — ஈஸ்வரமூலி / பெருமருந்துப் பூ",
+        chapterTitle: "Detectives (Espionage & Intelligence) – The Indian Birthwort Blossom",
+        flowerName: "The Indian Birthwort Blossom (ஈஸ்வரமூலி / பெருமருந்துப் பூ)",
+        tamilSummary:
+            "பெருமருந்தாம் பூவுளவும் சீரேடும் கோமானின் இரு திருவிழிகள் என்றே தெளிக என நிறுவி, தம்முலகில் யாவும் விரைந்தோர்தல் எந்நாளும் அம்பூப்போல் மன்னன் பணியென உணர்த்தி, வேவுகொள் பூப்போல் உணராத ஆள்வோற்கு வென்றியாம் பேறு மேவுமோ என வினவி, பணியாளர் கேளிர் பகைவரை முற்றும் கணித்துணரும் பூவொக்கும் வேவெனத் தெளிவித்து, மதிப்பிலாப் பூவேடம் நோக்கில் மருளான் எங்கும் உதிராமை உளவென வரையறுத்து, அறவோர் வடிவாய் அகம்புகுந்து பூப்போல் பிறர்வதைப்பும் சாயாத ஆளே ஒற்றென உயர்த்தி, ஒளித்தன ஓர வலியதாய்ப் பூப்போல் தெளித்ததில் ஊசலிலா நோக்கே உளவெனக் காட்டி, ஆய்ந்தாய்ந்து வேவீந்த செய்தியும் வேறான ஆய்வாலே பூப்போலத் தேர்க என வழிகாட்டி, மும்பூப்போல் ஒன்றொன்றை ஓராமல் ஏவுக நன்றிசையும் முவ்வுரையே மெய்யென முழங்கி, பலர்காண வேவோற்கு மாண்பீயேல் ஈயின் மலர்க்கரவு தானே வெளி என நிறைவுசெய்யும் ஈஸ்வரமூலி / பெருமருந்துப் பூவின் வாழ்வியல் — ஆரவாரமற்ற தோற்றம், சிதறாத ரகசியக் காப்பு, தனித்தனி முத்தரப்பு உறுதிப்படுத்தல் மற்றும் வெளிப்படுத்தாத பரிசளிப்பு ஆகியவையே நாட்டைக் காக்கும் மெய்யான உளவு அறிவு என்பதைக் குறள்கள் 581–590 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified trap-and-release, camouflage, and cross-corroboration designs of the Indian Birthwort Blossom, Chapter 59 frames intelligence not as reckless gossip, but as disciplined, verified sight safeguarding the state. Intelligence and noble treatises stand as a sovereign's two eyes (581); swiftly discerning all happenings across the realm every day is the king's duty (582); no victory comes to a ruler who fails to understand reality through scouts (583); true intelligence scrutinizes officials, kindred, and adversaries alike without blind spots (584); wearing an unsuspected guise, staying unflinching under sharp gazes, and never leaking secrets define a true agent (585); adopting humble ascetic form, penetrating hard-to-reach places, and remaining unbroken even under torment prove real resilience (586); uncovering hidden truths and holding doubt-free certainty over what is found mark dependable intelligence (587); even thoroughly gathered intelligence must be cross-verified by an independent probe (588); deploy agents unaware of one another, accepting truth only when three independent testimonies concur (589); and never honor an agent in public view, lest your own hand expose the guarded secret (590).",
+        architecturalArc: [
+            {
+                range: "581–584",
+                phase: "Eyes & Full Scrutiny",
+                traits: "Venom-countering vine with covert couriers • Curved chamber sensing every movement • Scout-dependent pollination victory • Translucent basal utricle inspecting every entrant"
+            },
+            {
+                range: "585–587",
+                phase: "Disguise & Zero Leakage",
+                traits: "Muted olive-green & maroon camouflage • Unobtrusive vine creeping through dense thickets • Downward-pointing hairs sealing inner pollen without doubt or slip"
+            },
+            {
+                range: "588–589",
+                phase: "Independent Verification",
+                traits: "Protogynous cross-pollination refusing single-chamber bias • Three separate sealed buds along one stem echoing three independent converging reports"
+            },
+            {
+                range: "590",
+                phase: "Private Reward",
+                traits: "Concealed basal reward shielding couriers from public exposure—keeping the guarded chamber unbreached"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Living ecosystems avoid catastrophic blind spots through quiet, distributed feedback loops—never mistaking loud surface chatter for verified reality. Just as the Indian Birthwort relies on unobtrusive colors, airtight inner timing, and independent cross-pollination across separate chambers rather than unverified self-echoes, wise governance and ecological stewardship thrive when leaders look past flattery, cross-verify facts from independent sources, and protect truth-tellers with quiet discretion.",
+        kurals: [
+            {
+                kuralNumber: 581,
+                line1: "பெருமருந்தாம் பூவுளவும் சீரேடும் கோமான்",
+                line2: "திருவிழிகள் என்றே தெளி.",
+                tamilPorul:
+                    "நஞ்சு முறிக்கும் பெருமருந்துப் பூ தன் குழல்வழி வண்டுகளைத் தூதாக அனுப்பி உயிர்வாழ்வைக் காப்பது போல, நுட்பமான பூவுளவாகிய ஒற்றுத்திறனும் அறநெறி உணர்த்தும் சீரேடும் ஆகிய இரண்டையுமே கோமானுக்குரிய இரு திருவிழிகள் என்றே தெளிவாக அறிக.",
+                meaning:
+                    "Just as the venom-countering Perumarunthu blossom safeguards its survival through silent winged couriers drawn into its curved chamber, let the sovereign clearly discern flower-like intelligence and noble treatises of governance as his two precious eyes."
+            },
+            {
+                kuralNumber: 582,
+                line1: "தம்முலகில் யாவும் விரைந்தோர்தல் எந்நாளும்",
+                line2: "அம்பூப்போல் மன்னன் பணி.",
+                tamilPorul:
+                    "தன் வளைந்த உட்கூட்டில் நுழையும் ஒவ்வொரு நுண்ணிய அசைவையும் தவறாமல் உணர்ந்து செயல்படும் அழகிய பெருமருந்து அம்பூவைப் போல, தம்முலகில் எந்நாளும் நிகழும் செய்திகள் யாவையும் விரைந்தோர்ந்து அறிதலே மன்னனின் தலையாய பணியாகும்.",
+                meaning:
+                    "Sensing every tiny winged visitor entering its curved green chamber without missing a movement, this finely engineered blossom stays continuously informed. Swiftly discerning everything that transpires across his realm on every single day is the king's foremost duty."
+            },
+            {
+                kuralNumber: 583,
+                line1: "வேவுகொள் பூப்போல் உணராத ஆள்வோற்கு",
+                line2: "மேவுமோ வென்றியாம் பேறு.",
+                tamilPorul:
+                    "நுண்வண்டுகளை வேவுதூதாகக் கொண்டு அயல்மகரந்தம் சேர்க்காவிடில் வித்துப் பேறு அடையாத பெருமருந்துப் பூவைப் போல, வேவுகொள் உளவால் நாட்டின் உண்மை நிலையை உணராத ஆள்வோற்கு, வென்றியாம் உயர்ந்த பேறு ஒருபோதும் வந்து மேவுமோ?",
+                meaning:
+                    "Just as the Birthwort blossom cannot win seed-bearing fruit without dispatching its tiny winged scouts to bridge separate blooms, will the blessing of victory ever come to a ruler who fails to discern truth through intelligence?"
+            },
+            {
+                kuralNumber: 584,
+                line1: "பணியாளர் கேளிர் பகைவரை முற்றும்",
+                line2: "கணித்துணரும் பூவொக்கும் வேவு.",
+                tamilPorul:
+                    "தன் குழல்மலர்க் கூட்டுக்குள் நுழையும் உயிர்கள் அனைத்தையும் வேறுபாடின்றித் தடுத்து ஆராய்ந்த பின்னரே விடுவிக்கும் பெருமருந்துப் பூவை ஒப்ப, தம் பணியாளர், சுற்றத்தாரான கேளிர், பகைவர் ஆகிய அனைவரையும் முற்றும் கணித்துணர்ந்து அறிவதே மெய்யான வேவாகும்.",
+                meaning:
+                    "Holding and inspecting every incoming creature inside its translucent basal chamber without exception before releasing it, the Birthwort blossom mirrors thorough scrutiny. Comprehensively assessing officials in service, one's own kindred, and adversaries alike—that alone is true espionage."
+            },
+            {
+                kuralNumber: 585,
+                line1: "மதிப்பிலாப் பூவேடம் நோக்கில் மருளான்",
+                line2: "உதிராமை எங்கும் உளவு.",
+                tamilPorul:
+                    "புறத்தே ஆரவாரமற்ற பச்சை-பழுப்புப் பூவேடம் பூண்டு, தகுந்த வேளை வரும்வரை தன் உட்கூட்டு ரகசியத்தைச் சிதறி உதிரவிடாமல் காக்கும் பெருமருந்துப் பூவைப் போல, பிறர் ஐயுறாத மதிப்பிலா வேடம் கொண்டு, கூரிய நோக்கில் மருளாமல், எங்கும் செய்தியை உதிர்க்காமல் காக்க வல்லதே மெய்யான உளவாகும்.",
+                meaning:
+                    "Wearing an unremarkable olive-green and earthy-maroon disguise that draws zero suspicion while sealing its inner pollen behind downward hairs so nothing leaks prematurely, the Birthwort models covert mastery. Carrying an unsuspected disguise, never flinching under piercing gazes, and never spilling secrets anywhere—that alone is true intelligence."
+            },
+            {
+                kuralNumber: 586,
+                line1: "அறவோர் வடிவாய் அகம்புகுந்து பூப்போல்",
+                line2: "பிறர்வதைப்பும் சாயாத ஆள்.",
+                tamilPorul:
+                    "எளிய காட்டுப் புதர்களின் உட்பகுதியில் ஓசையின்றிப் படர்ந்து, குறுகிய குழல்வழி நுழைந்து கடும் பிடியிலும் உடையாது நிலைக்கும் பெருமருந்துப் பூவைப் போல, அறவோர் வடிவம் பூண்டு எவரும் செல்ல இயலா அகம் புகுந்து ஆய்ந்து, பிறர் வதைத்துத் துன்புறுத்தினும் மனம் சாயாமல் நிலைப்பவனே தகுந்த உளவாளாவான்.",
+                meaning:
+                    "Creeping unobtrusively into dense thickets in humble colors and enduring tight confinement inside its tubular vault without breaking, the Birthwort reflects quiet endurance. Assuming the humble form of ascetics, penetrating inaccessible inner realms, and remaining unbroken even under others' torment—such is the true agent."
+            },
+            {
+                kuralNumber: 587,
+                line1: "ஒளித்தன ஓர வலியதாய்ப் பூப்போல்",
+                line2: "தெளித்ததில் ஊசலிலா நோக்கு.",
+                tamilPorul:
+                    "தன் மூடிய பச்சை உட்கூட்டுக்குள் மறைந்த செய்திகளைப் பிழையின்றிப் பக்குவப்படுத்தித் தெளிவுபடுத்தும் பெருமருந்துப் பூவைப் போல, மிக நுட்பமாக ஒளித்தனவற்றையும் ஓர்ந்து அறிய வலியதாய், அங்ஙனம் தெளித்ததில் சிறிதும் ஊசலாட்டமில்லாத உறுதியான நோக்கே மெய்யான உளவாகும்.",
+                meaning:
+                    "Receiving hidden pollen quietly inside its enclosed greenish utricle and holding it until fertilization is unmistakably assured, the Birthwort blossom tolerates zero guesswork. Capable of uncovering deeply concealed secrets and maintaining an unwavering, doubt-free gaze regarding what has been ascertained—that is true intelligence."
+            },
+            {
+                kuralNumber: 588,
+                line1: "ஆய்ந்தாய்ந்து வேவீந்த செய்தியும் வேறான",
+                line2: "ஆய்வாலே பூப்போலத் தேர்.",
+                tamilPorul:
+                    "ஓர் அரும்பில் மட்டும் சேரும் மகரந்தத்தை நம்பாமல் வேறொரு தனிமலரிலிருந்து வரும் தூதுவண்டின் வழியே உறுதிசெய்து கருவுறும் பெருமருந்துப் பூவைப் போல, ஓர் உளவாளி நன்கு ஆய்ந்தாய்ந்து வேவீந்த செய்தியையும், தொடர்பற்ற வேறான ஆய்வாலே மீண்டும் ஒப்பிட்டுத் தேர்ந்து தெளிக.",
+                meaning:
+                    "Refusing to rely on its own single chamber and completing fertilization solely through an independent winged courier arriving from another separate bloom, the protogynous Birthwort insists on corroboration. Even a report brought by a scout who probed thoroughly must be cross-checked and verified through a separate, independent inquiry like this blossom."
+            },
+            {
+                kuralNumber: 589,
+                line1: "ஒன்றொன்றை ஓராமல் ஏவுக மும்பூப்போல்",
+                line2: "நன்றிசையும் முவ்வுரையே மெய்.",
+                tamilPorul:
+                    "ஒரே கொடியில் தனித்தனி மூடிய கூடுகளாய் ஒன்றையொன்று கலவாமல் செயல்படும் பெருமருந்தின் மும்பூக்களைப் போல, உளவாளர் ஒன்றொன்றை ஓராமல் தனித்தனியே ஏவுக; அவ்வாறு வெவ்வேறாய் வந்து நன்கு இசையும் முவ்வுரையே மெய்யெனத் தேறப்படும்.",
+                meaning:
+                    "Operating along one slender vine as three separate sealed floral chambers that never interfere with one another, the Birthwort clusters model compartmentalized truth. Dispatch agents so that one does not know another; only the threefold testimony that concurs harmoniously is truth."
+            },
+            {
+                kuralNumber: 590,
+                line1: "பலர்காண வேவோற்கு மாண்பீயேல் ஈயின்",
+                line2: "மலர்க்கரவு தானே வெளி.",
+                tamilPorul:
+                    "தன் தூதுவண்டுக்குத் தரும் தேனையும் ஊட்டத்தையும் புறத்தே காட்டாமல் மூடிய மலர்க்கூட்டுக்குள் மறைவாக வழங்கும் பெருமருந்தின் இயல்பிற்கு மாறாக, பலர் காணுமாறு வேவோற்குச் சிறப்பு மாண்பினை ஈயேல்; அங்ஙனம் ஈயின், காத்திருந்த மலர்க்கரவு போன்ற ரகசியம் தானே வெளிப்பட்டுவிடும்.",
+                meaning:
+                    "Unlike the discreet Birthwort blossom that rewards its winged couriers strictly inside its concealed basal chamber away from public eyes, never bestow honors upon a spy where others can see; if you do, your blossom-guarded secret stands exposed of its own accord."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 60: ஊக்கமுடைமை — இலவம்பூ (Kurals 591–600)
+    // MILESTONE: 600 / 1,330 KURALS COMPLETED!
+    // ======================================================================
+    {
+        chapterNumber: 60,                      // Automatically loads images/60.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "ஊக்கமுடைமை — இலவம்பூ",
+        chapterTitle: "Possession of Energy (Zeal) – The Red Silk Cotton Blossom",
+        flowerName: "The Red Silk Cotton Blossom (இலவம்பூ)",
+        tamilSummary:
+            "இலவம்பூப் போல்செல்வம் வீறே அதிலார் நிலங்கொண்டும் பூண்டவரோ சொல் என நிறுவி, மனவூற்றம் மெய்வளமே பொன்வளம் பூத்த சினையிலைபோல் தங்காது போம் என உணர்த்தி, செம்மலர்போல் சீர்தொலைத்தும் தம்வயத்தே திட்பம் உளர் எந்நாளும் நொந்துழலார் எனத் தேற்றி, அழியாத வீறுடையோன் பால் பூப்போல் வளம் தானே வழிதேடி வரும் என உறுதியளித்து, பொங்குநீர் மட்டே கயப்பூ வளர்நீளம் தங்கும் மனவளவே மாண்பெனத் தெளிவித்து, வான்பூப்போல் எண்ணுவ மாண்பெண்ணல் அன்னது நண்ணாதும் நண்ணிய பண்பென உயர்த்தி, மலர்மரம்போல் தகர்வினும் திண்ணோர் சோரார் பகைக்கணையுள் வேழ நிலைப்பெனக் காட்டி, வீறிலார் பூப்போல் கொடையாளி ஆகிய பாரினுள் மிடுக்கு காணார் எனச் சுட்டி, கானில் கொடுவேங்கை பூப்போல் எழின் நெடுமருப்பின் மாகளிறும் நெஞ்சஞ்சும் என முழங்கி, இலவம்போல் ஆழ்நெஞ்சம் திறனாம் அற்றோர் மாந்தர் உருக்கொண்ட தறியொப்பர் என நிறைவுசெய்யும் இலவம்பூவின் வாழ்வியல் — நிலையற்ற புறச்செல்வத்தைவிட உள்ளத்துள் கனலும் அழியாத ஊக்கமே வாழ்வின் மெய்யான சொத்தும் உயர்ச்சியும் என்பதைக் குறள்கள் 591–600 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified leafless-fire, nectar-oasis, and emergent-canopy designs of the Red Silk Cotton Blossom, Chapter 60—crowning our 600th Kural—proclaims inner mental energy as humanity's only indestructible wealth. Inner vigor alone counts as true possession, without which vast holdings stand hollow (591); vitality of mind is enduring wealth, whereas gold-wealth sheds and vanishes like seasonal leaves (592); those holding steadfast resolve never grieve in ruin even after losing outward prosperity (593); prosperity itself asks the way and comes of its own accord to one of unfailing vigor (594); just as a water-lily's stem matches flood depth, human stature matches the measure of the energetic mind within (595); let every aspiration aim at greatness, for even unfulfilled, lofty thought carries the nature of attainment (596); the resolute stand unshaken amid ruin like a war-elephant holding stately poise amid enemy arrows (597); those without inner vigor never taste the noble pride of living as generous benefactors (598); even a massive, long-tusked elephant trembles when a fierce energetic tiger leaps forth (599); and an abundant heart of zeal is true human strength—without it, people are lifeless timber-posts merely wearing human form (600).",
+        architecturalArc: [
+            {
+                range: "591–593",
+                phase: "Zeal Over Wealth",
+                traits: "Leafless bare boughs blazing crimson • Shed foliage mirroring fleeing gold • Unshaken dry-season bloom refusing grief"
+            },
+            {
+                range: "594–596",
+                phase: "Magnet & Loftiness",
+                traits: "Birds flocking from afar to brimming nectar cups • Water-depth & emergent root-to-canopy measure • Sky-aiming cups nourishing earth even when fallen"
+            },
+            {
+                range: "597–599",
+                phase: "Poise, Giving & Fire",
+                traits: "Thorn-armored trunk bracing dry gales like arrow-pierced elephant • Dry-season nectar charity • Blazing vigor outmatching sluggish giant bulk"
+            },
+            {
+                range: "600",
+                phase: "Living Fire vs. Timber",
+                traits: "Pulsing scarlet blossom on bare wood contrasting living inner zeal against lifeless timber in human shape—sealing Kural 600"
+            }
+        ],
+        greenThinkingPrinciple:
+            "True ecological resilience does not come from hoarding fragile external surpluses—it springs from regenerative inner vitality that can rebuild life even after winter strips everything bare. Just as the Red Silk Cotton tree sheds its leaves without despair, draws on deep internal reserves to feed an entire forest in dry scarcity, and lifts buoyant silk-cotton seeds across the sky, human communities flourish when we invest in inner energy, bold purpose, and generous renewal rather than clinging anxiously to passing material stores.",
+        kurals: [
+            {
+                kuralNumber: 591,
+                line1: "இலவம்பூப் போல்செல்வம் வீறே அதிலார்",
+                line2: "நிலங்கொண்டும் பூண்டவரோ சொல்.",
+                tamilPorul:
+                    "இலைகளெல்லாம் உதிர்ந்த வெற்றுக் கிளையிலும் தன் உள்ளாற்றலால் தீப்போல் பூத்துப் பொலியும் இலவம்பூவைப் போல, ஒருவருக்கு மெய்யான செல்வம் என்பது உள்ளத்தின் வீறாகிய மனவூக்கமே ஆகும்; அதில்லாதவர் நிலம் முதலான பொருள்களைக் கொண்டிருந்தாலும் அவற்றை மெய்யாகப் பூண்டவரோ? சொல்.",
+                meaning:
+                    "Erupting in fiery scarlet chalices directly off bare, leafless boughs solely through its own surging vitality, the Red Silk Cotton blossom proves where true wealth resides. Inner vigor alone is real wealth; without it, even those holding vast lands—do they truly possess anything? Tell."
+            },
+            {
+                kuralNumber: 592,
+                line1: "மனவூற்றம் மெய்வளமே பொன்வளம் பூத்த",
+                line2: "சினையிலைபோல் தங்காது போம்.",
+                tamilPorul:
+                    "இலவம்பூ பூத்த கிளையாகிய சினையில் முன்பிருந்த பசுமை இலைகள் பருவம் மாறியதும் நிலைக்காது உதிர்ந்து போவது போலப் பொன்பொருள் வளமானது தங்காது நீங்கிப் போம்; ஆனால் உள்ளத்தே சுரக்கும் மனவூற்றமே ஒருவருக்கு என்றும் அழியாத மெய்வளமாகும்.",
+                meaning:
+                    "Just as green foliage along the blossoming Ilavam branch drops away cleanly when the dry season turns, gold-wealth never abides—it departs and vanishes. Surging vitality of mind alone stands as true, enduring wealth."
+            },
+            {
+                kuralNumber: 593,
+                line1: "செம்மலர்போல் சீர்தொலைத்தும் நொந்துழலார் எந்நாளும்",
+                line2: "தம்வயத்தே திட்பம் உளர்.",
+                tamilPorul:
+                    "தன் பசுமைத் தழைவளத்தை முற்றிலும் தொலைத்த பின்னரும் வாடாமல் செந்தழல் செம்மலராய் மலர்ந்து நிமிரும் இலவம்பூவைப் போல, தம்வயத்தே மாறாத மனத்திட்பம் உடையோர், புறத்தே உள்ள செல்வச் சீரைத் தொலைத்த போதும் எந்நாளும் மனம் நொந்து உழல மாட்டார்.",
+                meaning:
+                    "Stripped completely of its leafy wealth yet blazing upright in bold crimson cups without a trace of despair, the Ilavam blossom models unshaken spirit. Those who hold steadfast resolve firmly within their own grasp never grieve in anguish on any day, even after losing outward prosperity."
+            },
+            {
+                kuralNumber: 594,
+                line1: "வழிதேடிப் பூப்போல் வளம்வரும் தானே",
+                line2: "அழியாத வீறுடையோன் பால்.",
+                tamilPorul:
+                    "வறண்ட வானிலும் தேன்நிறைந்து ஒளிரும் இலவம்பூவைப் பறவைகள் தொலைவிலிருந்து வழிதேடித் தாமே வந்து கூடுவது போல, தளர்ந்து அழியாத மனவீறுடையோனிடம் செல்வ வளமானது வழிகேட்டுத் தேடித் தானே வந்து சேரும்.",
+                meaning:
+                    "Just as flocks of birds seek out the nectar-brimming scarlet Ilavam blossom across dry skies of their own accord, prosperity itself asks the way and arrives naturally at the side of one who possesses unfailing vigor."
+            },
+            {
+                kuralNumber: 595,
+                line1: "பொங்குநீர் மட்டே கயப்பூ வளர்நீளம்",
+                line2: "தங்கும் மனவளவே மாண்பு.",
+                tamilPorul:
+                    "குளத்தில் பொங்கும் நீரின் ஆழமட்டே அதில் உள்ள கயப்பூவின் தண்டு வளரும் நீளம் அமையும்; அதுபோலவே ஆழ்வேர் வலிமைக்கொப்ப வானுயர ஓங்கும் இலவம்பூவைப் போலவும், மாந்தரின் அகத்தே தங்கும் மனவளத்தின் அளவே அவர்தம் வாழ்வின் உயர்மாண்பு அமையும்.",
+                meaning:
+                    "The growing stem-length of a pond blossom matches strictly the depth of the surging water—just as the towering Ilavam canopy rises to the exact measure of its deep inner sap. In the very same way, human eminence matches the exact measure of the energetic mind dwelling within."
+            },
+            {
+                kuralNumber: 596,
+                line1: "எண்ணுவ வான்பூப்போல் மாண்பெண்ணல் அன்னது",
+                line2: "நண்ணாதும் நண்ணிய பண்பு.",
+                tamilPorul:
+                    "வானளாவிய உச்சியில் செந்தழலாய்ப் பூத்து, கீழே உதிர்ந்து வீழ்ந்தாலும் மான், பறவை, மன்பதை எனப் பல்லுயிர்க்கும் பயனளிக்கும் வான்பூவான இலவம்பூவைப் போல, மனத்தால் எண்ணுவன யாவும் உயர்ந்த மாண்பையே எண்ணல் வேண்டும்; அச்செயல் கைகூடி நண்ணாது போனாலும், அம்மேன்மையான எண்ணமே கைகூடி நண்ணிய பண்பினை உடையதாகும்.",
+                meaning:
+                    "Rising toward the open sky like the lofty Ilavam crown—whose crimson cups still nourish forest life even after dropping whole to the earth—every aspiration should aim at greatness. Whatever you conceive in mind, aspire to nobility; even if it does not materialize, that lofty thought itself holds the very nature of attainment."
+            },
+            {
+                kuralNumber: 597,
+                line1: "தகர்வினும் சோரார் மலர்மரம்போல் திண்ணோர்",
+                line2: "பகைக்கணையுள் வேழ நிலைப்பு.",
+                tamilPorul:
+                    "சுடும் வறட்சியிலும் முட்கவசம் தாங்கிச் செம்மலர்களால் நிமிர்ந்து நிற்கும் இலவ மலர்மரத்தைப் போல, நிலைகுலையும் தகர்வினும் மனத்திண்ணோர் சிறிதும் தளர்ந்து சோரார்; அது, உடல் முழுதும் தைக்கும் பகைக்கணையுள் சிக்கியும் தன் பெருமை குலையாமல் நிமிர்ந்து நிற்கும் போர்வேழத்தின் நிலைப்பிற்கு ஒப்பாகும்.",
+                meaning:
+                    "Standing tall in blazing crimson blooms atop its thorn-armored trunk through scorching dry gales, the flowering Ilavam tree never bows to hardship. Even amid shattering ruin, the resolute never falter—matching the stately, unyielding poise of a war-elephant standing firm amid a shower of enemy arrows."
+            },
+            {
+                kuralNumber: 598,
+                line1: "வீறிலார் பூப்போல் கொடையாளி ஆகிய",
+                line2: "பாரினுள் காணார் மிடுக்கு.",
+                tamilPorul:
+                    "பிற மரங்களெல்லாம் வறண்டு நிற்கும் வேனிலில் பல்லுயிர்க்கும் தேன்கிண்ணம் வாரியிறைக்கும் கொடைமலரான இலவம்பூவைப் போல, \"யாம் பிறர்க்கு வழங்கும் கொடையாளி!\" என இவ்வுலகப் பாரினுள் தலைநிமிரும் உயர்ந்த மிடுக்கினை, உள்ளத்தில் மனவீறு இல்லாதவர் ஒருபோதும் காண மாட்டார்.",
+                meaning:
+                    "Unlike the generous Ilavam blossom—which pours sweet nectar from dozens of crimson chalices to sustain birds and forest creatures through dry scarcity—those devoid of inner vigor never behold upon this earth the noble pride of standing as generous benefactors."
+            },
+            {
+                kuralNumber: 599,
+                line1: "நெடுமருப்பின் மாகளிறும் நெஞ்சஞ்சும் கானில்",
+                line2: "கொடுவேங்கை பூப்போல் எழின்.",
+                tamilPorul:
+                    "நீண்டு கூர்ந்த நெடுமருப்பும் மலைபோன்ற மாகளிறு உடலும் கொண்ட யானையும்கூட, கானில் வாழும் கொடுவேங்கையாகிய புலி சுடரும் இலவம்பூப் போல் சீற்ற வீறுடன் பாய்ந்து எழின், தன் அளவற்ற உடல்வலிமையையும் மறந்து நெஞ்சஞ்சி நடுங்கும்.",
+                meaning:
+                    "Even a massive bull-elephant armed with long sharp tusks trembles at heart in the forest if a fierce tiger leaps forth with blazing vigor like the fiery Ilavam blossom—proving that concentrated inner energy overwhelms sheer sluggish bulk."
+            },
+            {
+                kuralNumber: 600,
+                line1: "திறனாம் இலவம்போல் ஆழ்நெஞ்சம் அற்றோர்",
+                line2: "தறியொப்பர் மாந்தர் உரு.",
+                tamilPorul:
+                    "வெற்றுக் கிளையிலும் உயிர்ச்சுடராய் மலரும் இலவம்போல் உள்ளத்தில் சுரக்கும் ஆழ்நெஞ்ச ஊக்கமே ஒருவருக்கு மெய்யான திறனாகும்; அவ்வாழ்நெஞ்சம் அற்றோர் புறத்தே மாந்தர் உரு கொண்டிருந்தாலும் அகத்தே உயிர்த்துடிப்பற்ற மரத்தறிக்கு ஒப்பவரே ஆவர்.",
+                meaning:
+                    "Like the blazing Ilavam pulsing with scarlet life upon bare wood, an abundant, energetic heart is a person's true strength. Those utterly devoid of that deep inner fire are equal to lifeless timber-posts—differing only in wearing human form."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 61: மடியின்மை — கடுகுப்பூ (Kurals 601–610)
+    // ======================================================================
+    {
+        chapterNumber: 61,                      // Automatically loads images/61.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "மடியின்மை — கடுகுப்பூ",
+        chapterTitle: "Unsluggishness (Freedom from Sloth) – The Indian Mustard Blossom",
+        flowerName: "The Indian Mustard Blossom (கடுகுப்பூ)",
+        tamilSummary:
+            "கடுகுப்பூப் போல்குலமாம் மங்காச் சுடரே படுசோம்பல் கார்படரப் போம் என நிறுவி, குலத்தைக் குலமாய் நயப்போர் மலர்போல் அயர்வை அழிவாய்க் கொளல் என உணர்த்தி, நெஞ்சுள் அயர்வுபூண் மலரொவ்வா மூடன் மரபு அவன்முன்னே துஞ்சும் என எச்சரித்து, பூமறந்து ஆழ்சோம்பில் சீருழைப்பு அற்றோர்க்கு வாழ்வழிந்து மாசு மிகும் எனக் காட்டி, பூவொவ்வாப் பிந்தல் அயர்வுறக்கம் சோம்பலிந்நால் நொந்தழிவோர் காதல் புணையென வரையறுத்து, பார்வேந்தர் செல்வம் கிடைத்தாலும் பூவொவ்வாச் சோர்வோர்க்கு நற்பேறும் இன்றெனத் தெளிவித்து, புகழுழைப்பு விட்டுச் சோம்பும் பூவொவ்வார் இகழுரை சீற்றமும் காதேற்பர் என விழிப்பூட்டி, பொன்மரபில் சோம்பல் நிலைப்பின் மலர்வாட வன்பகைக்குத் தொழும்பு நல்கும் எனச் சுட்டி, கிளையாட்சி சேர்ந்த பழுதெல்லாம் பூப்போல் தளர்வாட்சி நீக்க அறும் என நம்பிக்கையூட்டி, அயர்விலாக் கோமாற்குப் பூப்போல் உயர்மாயோன் தாள்கடந்த பார் உடனாம் என நிறைவுசெய்யும் கடுகுப்பூவின் வாழ்வியல் — தள்ளிப்போடுதலும் சோம்பலும் இல்லாத சுறுசுறுப்பான உழைப்பே குடிப்பெருமையைக் காக்கும் விளக்கும் வையகம் வெல்லும் ஆற்றலும் என்பதைக் குறள்கள் 601–610 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified sequential-blooming, four-petaled, and short-season harvest designs of the Indian Mustard Blossom, Chapter 61 unmasks sloth as silent destruction and celebrates tireless initiative as world-spanning mastery. The unfailing lamp of family honor extinguishes the moment the dark cloud of sloth settles over it (601); those who wish their lineage to shine as a true house must treat sloth itself as ruin (602); the family of a fool harboring sloth in his heart perishes even before he does (603); sinking into deep sloth without noble effort ruins livelihood and multiplies faults (604); procrastination, forgetfulness, excessive sleep, and sloth form the cherished pleasure-vessel of those bound for ruin (605); even the wealth of earth's sovereigns yields no noble gain to the sluggish (606); abandoning praiseworthy effort for sloth brings sharp rebuke and scornful words to one's ears (607); sloth settling into a golden lineage withers its bloom and delivers it into slavery under fierce enemies (608); casting off the reign of sloth erases every blemish that ever crept into family honor (609); and a sovereign completely free from sloth gains all at once the entire expanse spanned by the sacred foot of the Lofty Thirumal (610).",
+        architecturalArc: [
+            {
+                range: "601–603",
+                phase: "Lamp & Lineage",
+                traits: "Radiant golden mustard-field lamp dimmed by dark sloth • Simultaneous lower pods & upper buds • Brief season proving idleness kills the parent stalk early"
+            },
+            {
+                range: "604–606",
+                phase: "Four Vices & Rich Soil",
+                traits: "Untended stalling patch overrun by blemishes • Four alert cruciform petals contrasting procrastination, heedlessness, sleep & sloth • Dormant seed barren even in royal soil"
+            },
+            {
+                range: "607–609",
+                phase: "Rebuke, Weeds & Renewal",
+                traits: "Active bloom earning harvest praise vs. sluggish patch drawing scorn • Invasive weeds enslaving a stalling crop • Breaking dormancy to wipe field blemishes clean in gold"
+            },
+            {
+                range: "610",
+                phase: "Horizon-Spanning Gold",
+                traits: "A single tiny mustard seed sweeping entire plains into golden abundance—mirroring a sloth-free sovereign claiming the world all at once"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Seasons never wait for human hesitation—living soil rewards those who move in crisp, timely harmony with rain, sunlight, and germination windows while penalizing delay with invasive weeds and lost harvests. Just as the Indian Mustard blossom converts lower blooms directly into green seed-pods even as fresh golden buds open at its crown, sustainable communities thrive when we replace procrastination and complacency with joyful, unbroken stewardship.",
+        kurals: [
+            {
+                kuralNumber: 601,
+                line1: "கடுகுப்பூப் போல்குலமாம் மங்காச் சுடரே",
+                line2: "படுசோம்பல் கார்படரப் போம்.",
+                tamilPorul:
+                    "சோம்பலின்றித் தொடர்ந்து மலர்ந்து குளிர்கால வயலெங்கும் பொன்னொளி பரப்பும் கடுகுப்பூப் போல, ஒருவரின் உயர்ந்த குலமாம் மங்காச் சுடரானது, கொடிய படுசோம்பல் என்னும் இருள்கார் படரத் தொடங்கியவுடன் ஒளிமங்கி அழிந்து போம்.",
+                meaning:
+                    "Lighting entire winter fields in steady golden brilliance through unbroken sequential blooming, the Indian Mustard blossom mirrors an unfailing family lamp. Even the unfading radiance of a noble lineage goes out and vanishes the moment the dark cloud of sloth spreads across it."
+            },
+            {
+                kuralNumber: 602,
+                line1: "குலத்தைக் குலமாய் நயப்போர் அயர்வை",
+                line2: "மலர்போல் அழிவாய்க் கொளல்.",
+                tamilPorul:
+                    "தண்டின் அடியில் நெற்றுக் காய்த்தபடியே உச்சியில் புதிய அரும்புகளைத் தப்பாமல் மலர்த்தி ஒரு கணமும் ஓயாது உழைக்கும் கடுகுமலரைப் போல, தம் குலத்தைச் சீரிய குலமாய்ச் சிறக்க நயப்போர், சோம்பலாகிய அயர்வைத் தம் வாழ்வின் அழிவாய்க் கருதியே ஒழுகல் வேண்டும்.",
+                meaning:
+                    "Ripening green seed-pods along its lower stem while simultaneously opening fresh golden buds at its crown without pausing a single day, the Mustard blossom treats idleness as ruin. Those who desire their lineage to flourish as a truly noble house should regard sloth itself as destruction."
+            },
+            {
+                kuralNumber: 603,
+                line1: "நெஞ்சுள் அயர்வுபூண் மூடன் மலரொவ்வான்",
+                line2: "துஞ்சும் மரபவன் முன்.",
+                tamilPorul:
+                    "குறுகிய பருவத்திற்குள் விரைந்து பூத்துக் காய்க்கும் கடுகுமலரின் சுறுசுறுப்பிற்கு ஒவ்வாமல், தன் நெஞ்சுள் சோம்பலாகிய அயர்வை விரும்பிப் பூண்டொழுகும் மூடன் பிறந்த குலமரபு, அவன் அழிந்து துஞ்சுவதற்கு முன்பே அழிந்து துஞ்சும்.",
+                meaning:
+                    "Unlike the brisk Mustard blossom that races through its brief cool season to secure a full harvest, the lineage of a fool who cherishes sloth inside his heart will perish even before he himself passes away."
+            },
+            {
+                kuralNumber: 604,
+                line1: "ஆழ்சோம்பில் பூமறந்து சீருழைப்பு அற்றோர்க்கு",
+                line2: "வாழ்வழிந்து மாசு மிகும்.",
+                tamilPorul:
+                    "பருவம் தவறாது உழைத்துப் பொன்விளைவு தரும் கடுகுப்பூவின் நெறியை மறந்து ஆழ்சோம்பில் மூழ்கி, உயர்ந்த சீருழைப்பு அற்றோர்க்கு, அவர்தம் குடிவாழ்வு அழிந்து பழிதரும் மாசு மிகுந்து பெருகும்.",
+                meaning:
+                    "Just as an untended mustard patch that stalls in season loses its golden crop while pests and decay overrun the soil, for those who forget this blossom's brisk rhythm, sink into deep sloth, and lack noble exertion, their thriving house perishes and blemishes multiply."
+            },
+            {
+                kuralNumber: 605,
+                line1: "பிந்தல் அயர்வுறக்கம் சோம்பலிந்நால் பூவொவ்வா",
+                line2: "நொந்தழிவோர் காதல் புணை.",
+                tamilPorul:
+                    "நான்கு பொன்னிதழ்களும் எப்போதும் விழிப்புடன் விரியும் கடுகுப்பூவின் இயல்பிற்கு ஒவ்வாமல், செயலைத் தள்ளிப்போடும் பிந்தல், மறதியாகிய அயர்வு, மிகை உறக்கம், சோம்பல் ஆகிய இந்நான்கும், வாழ்வில் நொந்தழிவோர் விரும்பி ஏறும் காதல் புணையாகிய மரக்கலமாகும்.",
+                meaning:
+                    "Opposite to the Mustard blossom's four alert, wide-open golden petals, procrastination, heedless forgetfulness, excessive sleep, and sloth—these four are the cherished pleasure-vessel boarded eagerly by those bound for ruin."
+            },
+            {
+                kuralNumber: 606,
+                line1: "பார்வேந்தர் செல்வம் கிடைத்தாலும் பூவொவ்வாச்",
+                line2: "சோர்வோர்க்கு நற்பேறும் இன்று.",
+                tamilPorul:
+                    "எத்துணை வளமான மண்ணில் விதைத்தாலும் முளைக்காமல் கிடக்கும் விதை கடுகுப்பூவின் பொன்விளைவைப் பெறாதது போல, இப்பார் முழுவதையும் ஆளும் பார்வேந்தரின் பெருஞ்செல்வமே கைவசம் கிடைத்தாலும், கடுகுப்பூவின் சுறுசுறுப்பிற்கு ஒவ்வாத சோர்வோர்க்கு அதனால் எத்தகைய நற்பேறும் ஒருபோதும் இன்று.",
+                meaning:
+                    "Just as an idle seed lying dormant even in rich royal soil never attains the golden oil-harvest of an active Mustard bloom, even if the vast wealth of the sovereigns of the earth comes into their hands, no noble gain ever belongs to the sluggish."
+            },
+            {
+                kuralNumber: 607,
+                line1: "இகழுரை சீற்றமும் காதேற்பர் சோம்பிப்",
+                line2: "புகழுழைப்பு பூவொவ்வார் விட்டு.",
+                tamilPorul:
+                    "வண்டினம் போற்றப் பருவம் தவறாமல் மலர்ந்து நெற்றுச் சேர்க்கும் கடுகுப்பூவின் உழைப்பிற்கு ஒவ்வாராய், சான்றோர் போற்றும் புகழுழைப்பை விட்டுவிட்டுச் சோம்பிக் கிடப்போர், பிறர் இகழ்ந்து பேசும் இகழுரையையும் கடிந்துரைக்கும் சீற்றத்தையும் தம் காதால் ஏற்பர்.",
+                meaning:
+                    "Unlike the diligent Mustard bloom that earns every farmer's praise through timely flowering and fruiting, those who indulge in sloth and abandon praiseworthy exertion will hear sharp rebuke and scornful words with their own ears."
+            },
+            {
+                kuralNumber: 608,
+                line1: "பொன்மரபில் சோம்பல் நிலைப்பின் மலர்வாட",
+                line2: "வன்பகைக்கு நல்கும் தொழும்பு.",
+                tamilPorul:
+                    "சுறுசுறுப்பாக வளரும் கடுகு வயலில் வளர்ச்சி தேங்கி நின்றால் பகைக்களைகள் ஆக்கிரமித்துப் பொன்மலர் வாட வயலையே அடிமைப்படுத்துவது போல, உயர்ந்த பொன்மரபில் சோம்பல் புகுந்து நிலைத்துவிட்டால், அது அக்குலத்தின் செழிப்பு மலர்வாடுமாறு அவர்களை வன்பகைக்குத் தொழும்பாகிய அடிமையாக நல்கிவிடும்.",
+                meaning:
+                    "Just as a stalling mustard field quickly lets aggressive weeds invade, wilt its golden blossoms, and capture the ground, if sloth settles into a noble golden lineage, it withers their bloom and hands them over into slavery under fierce enemies."
+            },
+            {
+                kuralNumber: 609,
+                line1: "கிளையாட்சி சேர்ந்த பழுதெல்லாம் பூப்போல்",
+                line2: "தளர்வாட்சி நீக்க அறும்.",
+                tamilPorul:
+                    "மழைத்துளி பட்டதும் தயக்கமின்றி முளைத்துப் பொற்கதிராய் மலர்ந்து வயலின் வெறுமையை முற்றிலும் போக்கும் கடுகுப்பூவைப் போல, ஒருவனின் குலப்பெருமையாகிய கிளையாட்சியுள் புகுந்து சேர்ந்த பழுதெல்லாம், அவன் தன்னிடம் உள்ள தளர்வாட்சியாகிய சோம்பலை நீக்க அக்கணமே அற்றுப்போகும்.",
+                meaning:
+                    "Just as the Mustard blossom erases winter barrenness across an entire field the instant dormancy breaks and fresh golden blooms surge upward, every blemish that has entered one's family dignity vanishes completely once a person casts off the reign of sloth."
+            },
+            {
+                kuralNumber: 610,
+                line1: "அயர்விலாக் கோமாற்குப் பூப்போல் உடனாம்",
+                line2: "உயர்மாயோன் தாள்கடந்த பார்.",
+                tamilPorul:
+                    "ஒரு சிறுகடுகு வித்து சோம்பலின்றி விரைந்து மலர்ந்து கண் எட்டும் தொலைவெங்கும் வயல்களைப் பொன்மயமாய்த் தன்வயப்படுத்தும் கடுகுப்பூவைப் போல, அயர்வாகிய சோம்பலில்லாத கோமாற்கு, உயர்மாயோன் ஆகிய திருமால் தன் திருத்தாளால் அளந்து கடந்த இவ்வுலகப் பார் முழுவதும் ஒருசேர உடனாம்.",
+                meaning:
+                    "Just as a tiny, tireless mustard seed sweeps across wide horizons to crown whole plains in a unified sea of gold, for a sovereign wholly free from sloth, the entire world spanned by the sacred foot of the Lofty Thirumal becomes his all at once."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 62: ஆள்வினையுடைமை — நிலக்கடலைப்பூ (Kurals 611–620)
+    // ======================================================================
+    {
+        chapterNumber: 62,                      // Automatically loads images/62.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "ஆள்வினையுடைமை — நிலக்கடலைப்பூ",
+        chapterTitle: "Manly Effort (Perseverance) – The Groundnut Blossom",
+        flowerName: "The Groundnut Blossom (நிலக்கடலைப்பூ)",
+        tamilSummary:
+            "கடலைப்பூப் போற்கடிதாம் என்றயரல் நீக்கு தொடருழைப்பால் மாண்பு வரும் என நிறுவி, பணியுள் இடைவிடல் பூப்போல் தவிர்க தணிந்தோரைப் பார் தள்ளிவிடும் என எச்சரித்து, உழைப்பென்ற பூச்சால்பில் என்றென்றும் மழைக்கொடையாம் மேலான வீறு மன்னும் என உயர்த்தி, வல்லாற்றல் பூவொவ்வான் நல்லீகை கோழைக்கை வில்லாற்றல் ஒப்ப அறும் எனக் காட்டி, உவகை நயவான் பணிநயப்பான் தம்மோர் கவலை களைவிழுதாம் காலெனத் தெளிவித்து, திறலுழைப்பே பூப்போல் வளஞ்சேர்க்கும் அற்றேல் வறுமையை உள்ளே இடும் என வரையறுத்து, சோர்வுளாள் கார்தவ்வை சாற்றுவார் சோர்விலான் வேருளாள் பூமகள் தானென முழங்கி, பூப்போல் விதிக்குறை பாரில் வசையன்று மதியுணர்ந்து சோர்தலே வசையென விழிப்பூட்டி, வானருளால் வாய்க்காது போயினும் பூப்போல ஊனுழைத்தால் ஊதியம் உண்டென உறுதியளித்து, மண்பூப்போல் மங்காமல் ஆற்றும் அவர் பொங்குவிதிப் பின்புறமும் நோக்குவார் என நிறைவுசெய்யும் நிலக்கடலைப்பூவின் வாழ்வியல் — எளிமையாய் மலர்ந்து மண்ணுக்குள் ஆழ்ந்துழைத்து வளம் பெருக்கும் தொடர்முயற்சியே வறுமையைப் போக்கி, பிறர்க்கும் உதவி, எதிர்க்கும் ஊழையும் வெல்லும் மெய்யான ஆள்வினை என்பதைக் குறள்கள் 611–620 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified geocarpic-pegging, nitrogen-fixing, and dryland-endurance designs of the Groundnut Blossom, Chapter 62 proves that quiet, unflagging effort conquers scarcity, sustains benevolence, and ultimately turns back Fate itself. Never lose heart thinking a task is hard, for continuous toil brings greatness (611); guard against abandoning work midway, for the world leaves slackeners behind (612); the lofty pride of generous philanthropy abides strictly within the nobility of effort (613); benevolence without vigorous exertion fails like bow-prowess in a coward's hand (614); one who craves duty over ease stands as the supporting pillar wiping away his kindred's sorrow (615); vigorous effort amasses wealth while its absence brings poverty indoors (616); dark Misfortune dwells in sloth, whereas Fortune herself abides in the striving root of the unsluggish (617); lacking lucky circumstance brings no shame—faltering after clearly knowing what to do is true disgrace (618); even if Heaven withholds immediate success, bodily exertion never goes unpaid (619); and those who strive unflaggingly like the earth-drilling blossom will watch even surging Fate turn its back in defeat (620).",
+        architecturalArc: [
+            {
+                range: "611–613",
+                phase: "Grit & Generosity",
+                traits: "Tender peg drilling hard soil • Carrying underground pegging to completion • Nitrogen-fixing toil funding rain-like generosity"
+            },
+            {
+                range: "614–616",
+                phase: "Duty & Prosperity",
+                traits: "Stalled bloom vs. coward's bow • One-morning bloom plunging into dark earth as family pillar • Active pegs yielding buried gold vs. barren stems"
+            },
+            {
+                range: "617–619",
+                phase: "Fortune & Wages",
+                traits: "Blossom-Fortune abiding in active roots • Dryland resilience refusing excuses • Soil-enriching root labor paying wages even in lean rains"
+            },
+            {
+                range: "620",
+                phase: "Conquering Fate",
+                traits: "Tunneling beneath scorching sun and surface hazards—proving unflagging toil outmaneuvers surging Fate itself"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Regenerative abundance is rarely born from loud surface spectacle—it grows quietly beneath the soil through humble, persistent work that enriches the land even while feeding the community. Just as the Groundnut blossom blooms brightly for a single morning, immediately drives its pegs down into dark earth without complaining about lean skies, fixes life-giving nitrogen for future crops, and secures its harvest underground, human resilience triumphs over adversity when we trade easy excuses for steady, unflagging stewardship.",
+        kurals: [
+            {
+                kuralNumber: 611,
+                line1: "கடலைப்பூப் போற்கடிதாம் என்றயரல் நீக்கு",
+                line2: "தொடருழைப்பால் மாண்பு வரும்.",
+                tamilPorul:
+                    "கடினமான மண்ணைத் துளைத்து உள்ளே சென்று காய்விளைவிக்கும் நிலக்கடலைப்பூவைப் போல, \"இச்செயல் முடிப்பதற்குக் கடிதாம்\" என்று எண்ணி உள்ளம் தளர்ந்து அயரலை நீக்குக; தளராத தொடருழைப்பால் வாழ்வில் உயர்ந்த மாண்பு தானே வரும்.",
+                meaning:
+                    "Drilling its tender fertilized peg straight down through firm, gritty soil without flinching, the Groundnut blossom refuses to retreat from difficulty. Cast aside faintheartedness thinking a task is too hard; through unbroken, continuous effort, true greatness will surely arrive."
+            },
+            {
+                kuralNumber: 612,
+                line1: "பணியுள் இடைவிடல் பூப்போல் தவிர்க",
+                line2: "தணிந்தோரைத் தள்ளிவிடும் பார்.",
+                tamilPorul:
+                    "மேலே பொன்மலராய்ப் பூத்ததோடு நின்றுவிடாமல் தன் விழுதை மண்ணுள் ஆழ இறக்கிக் காயாக்கும் வரை ஓயாத நிலக்கடலைப்பூவைப் போல, மேற்கொண்ட பணியுள் முடிக்கும் முன் இடைவிடலைத் தவிர்க; ஏனெனில் பணியை முடிக்காமல் இடையே தணிந்தோரை இவ்வுலகப் பார் கைவிட்டுத் தள்ளிவிடும்.",
+                meaning:
+                    "Never stopping at bright surface petals—for a peg halted halfway above ground withers without bearing a single pod—the Groundnut blossom carries every undertaking to underground completion. Guard against abandoning a task midway like this bloom; the world casts aside those who slacken before finishing."
+            },
+            {
+                kuralNumber: 613,
+                line1: "உழைப்பென்ற பூச்சால்பில் என்றென்றும் மன்னும்",
+                line2: "மழைக்கொடையாம் மேலான வீறு.",
+                tamilPorul:
+                    "மண்ணடியில் இடைவிடாது உழைத்து வேர்முடிச்சால் நிலத்திற்கும் சத்துச் சேர்த்து, எண்ணெய் வளமும் உணவுமாய் உலகிற்கு வழங்கும் நிலக்கடலைப்பூவின் உழைப்பென்ற சால்பினுள்ளேயே, பிறர்க்கு உதவும் மழைக்கொடையாம் மேலான பெருமித வீறு என்றென்றும் நிலைத்து மன்னும்.",
+                meaning:
+                    "Enriching the surrounding earth through nitrogen-fixing roots while packing buried pods with nourishing oil and protein, the Groundnut blossom proves how hard labor sustains generosity. Within that floral nobility called effort forever abides the lofty, noble pride of rain-like philanthropy."
+            },
+            {
+                kuralNumber: 614,
+                line1: "வல்லாற்றல் பூவொவ்வான் நல்லீகை கோழைக்கை",
+                line2: "வில்லாற்றல் ஒப்ப அறும்.",
+                tamilPorul:
+                    "மண்ணைத் துளைத்து உழைக்கும் நிலக்கடலைப்பூவின் வல்லாற்றலுக்கு ஒவ்வாதவனின் பிறர்க்கு உதவும் நல்லீகை, போர்க்களத்தில் நடுங்கும் கோழைக்கையில் பிடித்த வில்லாற்றல் பயனற்றுப் போவதை ஒப்ப வீணாகி அறும்.",
+                meaning:
+                    "Unlike the vigorous Groundnut blossom that converts tireless downward drilling into abundant nourishment, the benevolent aspiration of one who lacks mighty effort fails and perishes—just like the prowess of a bow placed in a coward's hand."
+            },
+            {
+                kuralNumber: 615,
+                line1: "உவகை நயவான் பணிநயப்பான் தம்மோர்",
+                line2: "கவலை களைவிழுதாம் கால்.",
+                tamilPorul:
+                    "வெயிலில் அழகுகாட்டி நீடிக்கும் உவகையை விரும்பாமல் ஒரு காலையில் பூத்து உடனே மண்ணுள் இறங்கி உழைத்துத் தன் குடியைக் காக்கும் நிலக்கடலை விழுதைப் போல, தன் இன்ப உவகையை நயவாமல் பணிசெய்வதையே நயப்பான், தன் சுற்றத்தாராகிய தம்மோரின் கவலையைக் களைந்து தாங்கும் விழுதாம் தூண்கால் ஆவான்.",
+                meaning:
+                    "Refusing to linger in showy sunlit ease, the Groundnut blossom folds after one brief morning to drive its sustaining peg straight into dark soil labor. He who craves work rather than ease becomes—like this downward-anchoring peg—the steadfast supporting pillar that wipes away the sorrow of his kin."
+            },
+            {
+                kuralNumber: 616,
+                line1: "திறலுழைப்பே பூப்போல் வளஞ்சேர்க்கும் அற்றேல்",
+                line2: "வறுமையை உள்ளே இடும்.",
+                tamilPorul:
+                    "ஆழ்ந்து இறங்கும் ஒவ்வொரு விழுதாலும் மண்ணடியில் பொற்கடலை வளத்தைப் பெருக்கும் நிலக்கடலைப்பூவைப் போல, திறலுழைப்பே வாழ்வில் செல்வ வளஞ்சேர்க்கும்; அத்திறலுழைப்பு அற்றேல் அது இல்லத்தினுள் வறுமையைக் கொண்டுவந்து உள்ளே இடும்.",
+                meaning:
+                    "Turning every active peg driven beneath the surface into buried golden abundance while leaving stalled stems barren, the Groundnut blossom reveals the clear law of prosperity. Vigorous effort amasses wealth like this bloom; where that effort is lacking, it ushers poverty straight indoors."
+            },
+            {
+                kuralNumber: 617,
+                line1: "சோர்வுளாள் கார்தவ்வை சாற்றுவார் சோர்விலான்",
+                line2: "வேருளாள் பூமகள் தான்.",
+                tamilPorul:
+                    "உழைப்பின்றிச் சோம்பியிருக்கும் இடத்துள் இருண்ட கார்தவ்வையாகிய மூதேவி உறைவாள் என்று அறிஞர் சாற்றுவார்; நிலக்கடலைப்பூவின் மண்ணடி வேரில் பொன்விளைவு தங்குவது போல, சோர்விலானின் உழைப்பு வேருளாள் செல்வத் திருமகளாகிய பூமகள் தான்.",
+                meaning:
+                    "Sages declare that dark Misfortune (Thavvai) dwells inside sloth; while—just as golden harvest hides right within the active subterranean roots of the untiring Groundnut blossom—the Blossom-Goddess of Fortune herself dwells within the striving root of the unsluggish."
+            },
+            {
+                kuralNumber: 618,
+                line1: "விதிக்குறை பூப்போல் வசையன்று பாரில்",
+                line2: "மதியுணர்ந்து சோர்தல் வசை.",
+                tamilPorul:
+                    "வானத்து மழையோ வளமான மண்ணோ வாய்க்காத வறண்ட நிலத்திலும் சளைக்காமல் வேரூன்றிப் பூக்கும் நிலக்கடலைப்பூவைப் போல, விதிக்குறை நேர்வது இப்பாரில் எவர்க்கும் வசையன்று; ஆனால் செய்ய வேண்டியதை மதியுணர்ந்து அறிந்த பின்னும் உழைக்காமல் சோர்தலே மெய்யான வசையாகும்.",
+                meaning:
+                    "Taking root and blooming courageously across rain-fed, lean drylands without blaming barren soil, the Groundnut blossom knows no excuses. Experiencing a lack of favorable fortune is no disgrace upon this earth; discerning clearly what must be done and still faltering in effort—that alone is disgrace."
+            },
+            {
+                kuralNumber: 619,
+                line1: "வானருளால் வாய்க்காது போயினும் பூப்போல",
+                line2: "ஊனுழைத்தால் ஊதியம் உண்டு.",
+                tamilPorul:
+                    "பருவமழை தப்பி முழுக்காய் விளைவு வாய்க்காது போயினும் தன் வேர்முடிச்சால் மண்ணுக்குத் தழைச்சத்தும் பசுந்தீவனமும் தந்து பயனளிக்கும் நிலக்கடலைப்பூவைப் போல, வானருளாகிய தெய்வத்தால் ஒரு செயல் வாய்க்காது போயினும், தன் ஊன்வருத்தி ஊனுழைத்தால் அதற்குரிய ஊதியம் தவறாமல் உண்டு.",
+                meaning:
+                    "Even when erratic monsoon skies limit pod-fill, the Groundnut's subterranean root-nodule toil still rewards the field with enriched soil nitrogen and wholesome foliage. Even if fulfillment does not come through Heaven's decree, bodily exertion like this blossom's is guaranteed its true wages."
+            },
+            {
+                kuralNumber: 620,
+                line1: "பொங்குவிதிப் பின்புறமும் நோக்குவார் மண்பூப்போல்",
+                line2: "மங்காமல் ஆற்றும் அவர்.",
+                tamilPorul:
+                    "சுடும் மேல்வெயில், புயற்காற்று, பறவைகளின் தாக்குதல் ஆகிய புறஇடர் விதிகளை வெல்லத் தன் காயை மண்ணுக்கடியிலேயே கொண்டுசென்று காக்கும் மண்பூவான நிலக்கடலைப் போல, சிறிதும் மங்காமல் தளராது பணியாற்றும் அவர், எதிர்த்துப் பொங்கும் பொங்குவிதியின் பின்புறமும் புறமுதுகிட்டு ஓடுவதை நோக்குவார்.",
+                meaning:
+                    "Outmaneuvering scorching surface sun, fierce winds, and hungry raiders by carrying its precious harvest safely beneath the earth itself, the ground-drilling blossom overcomes harsh destiny through pure persistence. Those who strive unflaggingly like this earth-flower will behold even surging Fate turn its back in retreat."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 63: இடுக்கண் அழியாமை — வாடாமல்லி (Kurals 621–630)
+    // Completes Iyal 05: அரசியல் (Arasiyal — 25 Chapters • 250 Kurals)
+    // MILESTONE: 630 / 1,330 KURALS COMPLETED!
+    // ======================================================================
+    {
+        chapterNumber: 63,                      // Automatically loads images/63.jpg -> Pillar 02 -> Iyal 05 (அரசியல்)
+        tamilTitle: "இடுக்கண் அழியாமை — வாடாமல்லி",
+        chapterTitle: "Hopefulness in Trouble (Unfailing Cheerfulness in Adversity) – The Globe Amaranth Blossom",
+        flowerName: "The Globe Amaranth Blossom (வாடாமல்லி)",
+        tamilSummary:
+            "வாடாத பூப்போல் துயரில் சிரித்திடுக அதனைச் சாடிட வேறீடும் இன்றென நிறுவி, பேரலை நேராம் துயரும் மலர்போல ஓர்மதியோன் நெஞ்சாய்ந்தால் போம் என உணர்த்தி, மணிப்பூப்போல் அல்லல் அடையா அவர் அல்லலுக்கே அல்லல் தருவர் என முழங்கி, வன்பாதை பூப்போல் எருதொப்பான் தன்னைச்சேர் துன்பமே நொந்தழிதல் மெய்யெனத் தெளிவித்து, பயின்றே புகினும் மடல்போல் தளரான் துயரம் துயருள் விழும் என உயர்த்தி, பூப்போல் நிறைந்தோம் எனச்செருக்கா நெஞ்சு வறண்டோம் எனநொந்து வாடுமோ என வினவி, தம்மெய் துயர்க்குறியாம் என்றோர்ந்து தாள்பூப்போல் செம்மல் பதைப்பும் உறான் எனக் காட்டி, உவகை நயவான் இடர்மரபே காண்போன் மலர்போல் கவலை படான் என வரையறுத்து, அலர்போல் களிப்புள் களிப்பு விரும்பான் தளர்வுள் தளர்வும் கொளான் எனச் சமநிலை சுட்டி, பொங்கும் துயர்மகிழ்வாய்ப் பூப்போல் அகத்தேற்பின் பகைநயக்கும் மாண்பு தங்கும் என நிறைவுசெய்யும் வாடாமல்லியின் வாழ்வியல் — துன்பத்தைக் கண்டு வாடாத புன்சிரிப்பும், இன்பதுன்பங்களில் பிறழாத மனச்சமநிலையும், அறிவுத்தெளிவுமே எதிரியும் வியக்கும் அழியாத மாண்பைத் தரும் என்பதைக் குறள்கள் 621–630 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified unfading-bract, drought-poised, and heat-resilient designs of the Globe Amaranth Blossom, Chapter 63—sealing Iyal 05 (Arasiyal)—reveals unshaken cheerfulness as humanity's supreme armor against adversity. Greet sorrow with an unfading laugh, for nothing matches it in defeating trouble (621); even flood-like distress dissolves when a wise mind reflects over it calmly (622); those who refuse to suffer anguish in distress inflict distress upon distress itself (623); trouble meeting a steadfast bullock-like striver ends up defeated itself (624); even when hardships pile up wave after wave, sorrow meeting an unyielding heart falls into sorrow itself (625); a heart never swollen with pride in plenty never wilts in panic during scarcity (626); recognizing the body as a natural target for trials keeps the noble free from helpless panic (627); one who neither craves pleasure nor resents adversity as unnatural never suffers grief (628); one who does not crave further delight amid joy never takes on despondency amid hardship (629); and welcoming surging hardship itself as delight wins a greatness admired even by one's own enemies (630).",
+        architecturalArc: [
+            {
+                range: "621–623",
+                phase: "Cheerful Defiance",
+                traits: "Unfading magenta bloom greeting heat with a smile • Tight spherical bracts absorbing storm-waves • Turning scorching summer against itself"
+            },
+            {
+                range: "624–626",
+                phase: "Endurance & Equipoise",
+                traits: "Thriving along parched hard ground like a sturdy bullock • Overlapping papery bracts shrugging off repeated waves • Unchanged poise in monsoon plenty and dry drought"
+            },
+            {
+                range: "627–629",
+                phase: "Target & Detachment",
+                traits: "Outer papery bracts calmly absorbing sun and wind • Accepting harsh heat as natural order • Steady color across alternating seasons without wild swings"
+            },
+            {
+                range: "630",
+                phase: "Triumph Over Trial",
+                traits: "Retaining unfading brilliance even after severance—winning a greatness coveted even by adversaries and sealing Arasiyal"
+            }
+        ],
+        greenThinkingPrinciple:
+            "True resilience in living ecosystems is never brittle defiance—it is structural equanimity that neither over-consumes during wet abundance nor collapses when drought returns. Just as the Globe Amaranth wraps its delicate golden florets inside unfading papery bracts and stays luminous long after harshness strikes, human communities weather crisis not by panicking or clinging to comfort, but by meeting adversity with calm clarity, steady humor, and unbending grace.",
+        kurals: [
+            {
+                kuralNumber: 621,
+                line1: "வாடாத பூப்போல் துயரில் சிரித்திடுக",
+                line2: "சாடிட வேறீடும் இன்று.",
+                tamilPorul:
+                    "சுடும் வெயிலிலும் பறித்த பின்னும் தன் நிறமும் பொலிவும் குலையாமல் மலர்ந்திருக்கும் வாடாத பூவாகிய வாடாமல்லியைப் போல, வாழ்வில் துயர் வரும் பொழுதில் மனம் கலங்காது முகமலர்ந்து சிரித்திடுக; அத்துயரத்தை எதிர்நின்று சாடிட அதனைப் போல் வேறீடும் உலகில் இன்று.",
+                meaning:
+                    "Holding its bright magenta radiance unfaded through scorching sun and long after plucking, the Globe Amaranth greets harshness without wilting. When sorrow arrives, laugh cheerfully like this unfading blossom; to crush adversity down, there is no other equal on earth."
+            },
+            {
+                kuralNumber: 622,
+                line1: "பேரலை நேராம் துயரும் மலர்போல",
+                line2: "ஓர்மதியோன் நெஞ்சாய்ந்தால் போம்.",
+                tamilPorul:
+                    "பெருமழைத் தாக்கத்தையும் வறட்சியையும் தன் இறுக்கமான இதழ்க்கோள அமைப்பால் அமைதியாகத் தாங்கும் வாடாமல்லி மலரைப் போல, கடல் பேரலைக்கு நேரான பெருந்துயரமும், கூர்ந்த ஓர்மதியோன் அதனைத் தன் நெஞ்சால் அமைதியாக ஆய்ந்து சிந்தித்தால் அக்கணமே நீங்கிப் போம்.",
+                meaning:
+                    "Absorbing pounding rains and dry gales calmly through its densely layered spherical bracts, the Globe Amaranth never collapses before a storm. Even sorrow matching a massive flood-wave vanishes the moment a discerning mind, steady as this blossom, reflects over it calmly within."
+            },
+            {
+                kuralNumber: 623,
+                line1: "அல்லலுக்கே அல்லல் தருவர் மணிப்பூப்போல்",
+                line2: "அல்லல் அடையா அவர்.",
+                tamilPorul:
+                    "வெம்மையால் தன்னை வாட்ட வரும் கோடைக்கே வியப்புத் தருமாறு மேலும் ஒளிவீசி மலரும் மணிப்பூவான வாடாமல்லியைப் போல, துன்பமாகிய அல்லல் வந்து சேர்ந்த பொழுதும் அதனால் உள்ளம் வருந்தி அல்லல் அடையாதவர், அந்த அல்லலுக்கே அல்லலைத் தருவர்.",
+                meaning:
+                    "Shining even more vividly against the very summer heat meant to wither it, this gem-globe blossom turns hardship back upon itself. Those who refuse to suffer anguish when distress arrives—like this radiant bloom—inflict distress upon distress itself."
+            },
+            {
+                kuralNumber: 624,
+                line1: "வன்பாதை பூப்போல் எருதொப்பான் தன்னைச்சேர்",
+                line2: "துன்பமே நொந்தழிதல் மெய்.",
+                tamilPorul:
+                    "கரடுமுரடான வன்பாதைகளிலும் செம்மண் மேடுகளிலும் தளராமல் வளர்ந்து பூக்கும் வாடாமல்லிப் பூவைப் போலவும், மேடுபள்ளம் நிறைந்த வழிகளில் எல்லாம் வண்டியை இழுத்துச் செல்லும் உழைப்பு எருதை ஒப்பானும் ஆகியவனை வந்து சேரும் துன்பமே, அவனை வெல்ல இயலாது தானே நொந்தழிதல் மெய்யாகும்.",
+                meaning:
+                    "Blooming vigorously along hard, parched paths like this resilient flower—and pulling steadily over every rough obstruction like a sturdy bullock—when trouble confronts such a person, it is trouble itself that truly grows afflicted and perishes."
+            },
+            {
+                kuralNumber: 625,
+                line1: "பயின்றே புகினும் மடல்போல் தளரான்",
+                line2: "துயரம் துயருள் விழும்.",
+                tamilPorul:
+                    "ஒன்றன்மேல் ஒன்றாய் அடுக்கப்பட்ட தாள்மடல்களால் சூழ்ந்து காக்கப்பட்டு எந்த வெப்ப அலைக்கும் தளராத வாடாமல்லி மடலைப் போல, இடையறாது பயின்றே பல துன்பங்கள் தொடர்ந்து புகினும் உள்ளம் தளராதவனைச் சேர்ந்த துயரமே தானே துயருள் விழும்.",
+                meaning:
+                    "Fortified by overlapping layers of crisp papery bracts that refuse to sag even under wave after wave of tropical heat, the Globe Amaranth stands firm. Even if hardships press in repeatedly one after another, the sorrow that assails one who stays unshaken like these layered bracts falls into sorrow itself."
+            },
+            {
+                kuralNumber: 626,
+                line1: "வறண்டோம் எனநொந்து வாடுமோ பூப்போல்",
+                line2: "நிறைந்தோம் எனச்செருக்கா நெஞ்சு.",
+                tamilPorul:
+                    "மழைக்காலத்தில் மிகைஆடம்பரம் கொள்ளாமலும் கோடையில் வறண்டோம் என வாடாமலும் ஒரே சமநிலையில் திகழும் வாடாமல்லிப் பூவைப் போல, செல்வம் பெற்றபோது \"நாம் நிறைந்தோம்\" எனச்செருக்குக் கொள்ளாத நெஞ்சம், வறுமையுற்றபோது \"நாம் வறண்டோம்\" எனநொந்து வாடுமோ? ஒருபோதும் வாடாது.",
+                meaning:
+                    "Neither swelling boastfully during lush rains nor drooping in despair during dry spells, the Globe Amaranth maintains one serene poise across every season. Will a heart that never grew haughty boasting \"We are full!\" ever grieve and wilt crying \"We have dried up!\"? Never."
+            },
+            {
+                kuralNumber: 627,
+                line1: "தம்மெய் துயர்க்குறியாம் என்றோர்ந்து தாள்பூப்போல்",
+                line2: "செம்மல் பதைப்பும் உறான்.",
+                tamilPorul:
+                    "புறத்தே உள்ள தன் தாள்மடல்கள் வெயிலையும் காற்றையும் தாங்கும் இயல்பான இலக்காக அமைந்துள்ளதைப் போலத் தம் உடம்பாகிய மெய் துயரங்களுக்குக் குறியாம் என்பதைத் தெளிவாக ஓர்ந்து உணர்ந்த செம்மலாகிய சான்றோன், எத்துயர் வரினும் தாள்பூப்போல் நெஞ்சில் பதைப்பும் உறான்.",
+                meaning:
+                    "Bearing scorching sunlight and rough breezes directly on its outer papery bracts while keeping its inner core serene, this papery-bract blossom accepts exposure calmly. Discerning clearly that one's physical body is naturally a target for afflictions, the noble soul never suffers helpless panic."
+            },
+            {
+                kuralNumber: 628,
+                line1: "உவகை நயவான் இடர்மரபே காண்போன்",
+                line2: "கவலை மலர்போல் படான்.",
+                tamilPorul:
+                    "மென்மையான நிழலோ மிகைநீரோ நயவாமல் கடுவெயில் இடரே தன் இயல்பான மரபென ஏற்றுப் பொலியும் வாடாமல்லி மலரைப் போல, வாழ்வில் இன்ப உவகையை மிகையாக நயவாமல், துன்ப இடர்கள் வருவது உலக மரபே என்று தெளிவாகக் காண்போன், எக்காலத்தும் கவலை படான்.",
+                meaning:
+                    "Neither craving pampered shade nor excessive water, and embracing harsh dry sunshine as its natural order, the Globe Amaranth blooms untouched by despair. He who does not crave pleasure and clearly perceives adversity as the natural course of life never suffers grief like this unfading flower."
+            },
+            {
+                kuralNumber: 629,
+                line1: "களிப்புள் களிப்பு விரும்பான் அலர்போல்",
+                line2: "தளர்வுள் தளர்வும் கொளான்.",
+                tamilPorul:
+                    "பசுமை வளம் பொங்கும் பருவத்திலும் தன்னை மறந்து அளவுகடந்து மாறாமல், வறட்சிப் பருவத்திலும் சோர்வடையாமல் ஒரே சீராய் ஒளிரும் வாடாமல்லி அலரைப் போல, இன்பக் களிப்புள் மூழ்கி மேலும் களிப்பு விரும்பாதவன், துன்பத் தளர்வுள் சிக்கியபோதும் உள்ளத் தளர்வும் கொளான்.",
+                meaning:
+                    "Holding the exact same crisp magenta poise during lush monsoon abundance and stark dry scarcity alike, the full-blown Globe Amaranth knows no wild swings. He who does not crave further delight amid joyous times never takes on despondency amid times of distress."
+            },
+            {
+                kuralNumber: 630,
+                line1: "பொங்கும் துயர்மகிழ்வாய்ப் பூப்போல் அகத்தேற்பின்",
+                line2: "தங்கும் பகைநயக்கும் மாண்பு.",
+                tamilPorul:
+                    "வெப்பமும் பறிப்பும் ஆகிய துயரத்தையே தன் அழகு நிலைக்கும் மகிழ்வாய் அகத்தேற்றுத் திகழும் வாடாமல்லிப் பூவைப் போல, எதிர்த்துப் பொங்கும் துயரத்தையே மகிழ்வாய்த் தன் அகத்தே ஏற்றுக்கொண்டால், தன் பகைவரும் போற்றி நயக்கும் உயர்ந்த மாண்பு அவனிடத்தே நிலைத்துத் தங்கும்.",
+                meaning:
+                    "Turning scorching heat and even severance from the branch into its signature moment of unfading vibrancy, the Globe Amaranth transforms trial into triumph. If one welcomes surging hardship itself as delight within the heart like this blossom, an eminence admired even by one's enemies will abide within them."
+            }
+        ]
+    }
 
 ];
