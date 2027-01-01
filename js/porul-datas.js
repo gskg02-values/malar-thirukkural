@@ -3261,6 +3261,398 @@ const PORUL_CHAPTERS_DATA = [
                     "Turning scorching heat and even severance from the branch into its signature moment of unfading vibrancy, the Globe Amaranth transforms trial into triumph. If one welcomes surging hardship itself as delight within the heart like this blossom, an eminence admired even by one's enemies will abide within them."
             }
         ]
+    },
+
+    // ======================================================================
+    // CHAPTER 64: அமைச்சு — முருங்கைப்பூ (Kurals 631–640)
+    // Opens Iyal 06: அமைச்சியல் (Amaichiyal — Chapters 64–73)
+    // ======================================================================
+    {
+        chapterNumber: 64,                      // Automatically loads images/64.jpg -> Pillar 02 -> Iyal 06 (அமைச்சியல்)
+        tamilTitle: "அமைச்சு — முருங்கைப்பூ",
+        chapterTitle: "The Office of Minister – The Moringa Blossom",
+        flowerName: "The Moringa Blossom (முருங்கைப்பூ)",
+        tamilSummary:
+            "முருங்கைப்பூப் போல்வேளை ஏதுநெறி ஆற்றும் பெரும்பணியும் வல்லோனே துணை என நிறுவி, திண்மை இனமோம்பல் நூல்தேறல் ஊக்கமும் தண்மலர்போல் ஓர்வோடும் சேர்வதே சீரென உணர்த்தி, பூப்போல் பகுத்தலும் ஓம்பலும் அகன்றார்த் தொகுத்தலும் ஆற்றுவோனே தூணென உயர்த்தி, ஆய்தலும் ஆய்ந்தே இயற்றலும் பூப்போலச் சாயாது கூறுதலும் மாண்பெனத் தெளிவித்து, நெறியுணர்ந்து பூப்போல் நிறைவுரையோன் என்றும் குறியுணர்ந்தோன் ஆய்விற்கு நண்பென வரையறுத்து, கல்வியும் கூரறிவும் பூப்போலக் கொண்டோரை வெல்நுணுக்கம் பாரிடை ஏதென முழங்கி, ஏட்டுநெறி தேர்ந்திட்ட பின்னரும் பூப்போல நாட்டுநெறி தேர்ந்தே புரிக என வழிகாட்டி, மன்னன் மதிசிதைப்போன் ஆயினும் பூவொக்கும் தன்னருகோன் நற்சொல் பொறுப்பென உறுதிசெய்து, தீதுசூழ் பூப்புழுப்போல் சார்ந்தோனின் பாரினுள் மோதுபகை வெள்ளமே மேலென எச்சரித்து, அங்கமைய ஆய்ந்திடினும் தங்குவலி குன்றும் அவர் காயா மலரொப்பர் என நிறைவுசெய்யும் முருங்கைப்பூவின் வாழ்வியல் — நுட்பமான பகுத்தறிவு, உலகியல் உணர்வு, அஞ்சாத நற்சொல் மற்றும் செயலைக் காயாக முடிக்கும் தங்குவலியே மெய்யான அமைச்சின் இலக்கணம் என்பதைக் குறள்கள் 631–640 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified five-anther, water-clarifying, and adaptive-fruiting designs of the Moringa Blossom, Chapter 64—opening Iyal 06 (Amaichiyal)—defines counsel as practical wisdom that bridges principle, real-world context, and decisive completion. A true ministerial ally masters timing, means, method, and great arduous tasks (631); true excellence unites firmness, citizen-protection, scholarship, energy, and discernment into fivefold balance (632); dividing adversaries, cherishing allies, and reconciling the estranged make a statesman a true pillar (633); probing thoroughly, executing what is chosen, and speaking with unwavering certainty mark ministerial nobility (634); knowing ethics, speaking maturely, and discerning effective methods at all times qualify a true partner in counsel (635); no subtle obstacle on earth can stand before those who pair deep learning with keen innate intellect (636); even after mastering book-learned rules, act strictly in tune with the living ways of the world (637); even when a ruler ignores wise advice, speaking wholesome truth remains the minister's unyielding duty (638); an ocean of openly clashing foes is far preferable to one evil-plotting advisor hidden at one's side (639); and no matter how neatly they plan, those lacking abiding practical capability leave every enterprise unfinished like blooms that drop without fruiting (640).",
+        architecturalArc: [
+            {
+                range: "631–633",
+                phase: "Foundations & Diplomacy",
+                traits: "Five unequal petals & staggered buds for timing/means • Five golden anthers uniting five virtues • Water-clarifying separation, preservation & pollinator reunion"
+            },
+            {
+                range: "634–636",
+                phase: "Clarity & Intellect",
+                traits: "Single upright banner petal guiding decisively • Thornless year-round healing counsel • Dryland resilience paired with intricate floral geometry"
+            },
+            {
+                range: "637–639",
+                phase: "Realism, Duty & Treachery",
+                traits: "Budding adapted to live climate over rigid schedules • Regrowing wholesome blooms even when pruned harshly • Single stem-borer deadlier than open storms"
+            },
+            {
+                range: "640",
+                phase: "Execution to Fruition",
+                traits: "Orderly buds dropping un-fruited vs. vital blooms maturing into full drumstick pods—proving plans mean nothing without execution strength"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Sound policy—whether governing a nation or a watershed—fails when theoretical blueprints ignore living reality or stop short of practical execution. Just as the Moringa blossom aligns five-fold precision with local climate rhythms, clarifies murky water without harsh chemicals, sprouts back generously after pruning, and channels sap strictly into ripening nourishing pods, effective stewardship unites ethical vision, ecological realism, honest counsel, and steady follow-through.",
+        kurals: [
+            {
+                kuralNumber: 631,
+                line1: "முருங்கைப்பூப் போல்வேளை ஏதுநெறி ஆற்றும்",
+                line2: "பெரும்பணியும் வல்லோன் துணை.",
+                tamilPorul:
+                    "ஐந்திதழும் ஐந்து பொன்தாதும் வரிசை அரும்புகளும் கொண்டு தக்க பருவத்தில் துல்லியமாக மலர்ந்து காயாகும் முருங்கைப்பூவைப் போல, தகுந்த வேளை, வேண்டிய ஏதுவாகிய கருவி, செயல்படுத்தும் நெறி, ஆற்ற வேண்டிய அரிய பெரும்பணி ஆகியவற்றை ஆராய்ந்து முடிப்பதில் வல்லோனே அரசனுக்குரிய மெய்யான அமைச்சுத் துணையாவான்.",
+                meaning:
+                    "Aligning its five unequal ivory petals, five golden-amber anthers, and staggered buds with seasonal precision, the Moringa blossom prepares every detail before acting. He who excels in judging the right time, the required means, the proper method, and the arduous great enterprise to be performed is a sovereign's true ministerial ally."
+            },
+            {
+                kuralNumber: 632,
+                line1: "திண்மை இனமோம்பல் நூல்தேறல் ஊக்கமும்",
+                line2: "தண்மலர்போல் ஓர்வோடும் சீர்.",
+                tamilPorul:
+                    "ஐந்து பொன்தாதுகளும் ஒருங்கிணைந்து குளிர்ந்த மருத்துவ வளம் தரும் தண்மலரான முருங்கைப்பூவைப் போல, மனத்திண்மை, குடியினம் ஓம்பல், அறிவுநூல் தேறல், தளராத ஊக்கம் ஆகிய நான்கோடு நுட்பமான ஓர்வாகிய பகுத்தறிவும் கூடிய ஐந்தும் ஒருங்கே நிறைந்திருப்பதே சிறந்த அமைச்சுச் சீராகும்.",
+                meaning:
+                    "Uniting five vibrant golden stamens within one cooling, healing blossom to sustain life without a single thorn, the Moringa flower models harmonious wholeness. Resolute firmness, guarding the people, mastering treatises, and persistent energy—joined together with sharp discernment into fivefold unity—form true ministerial excellence."
+            },
+            {
+                kuralNumber: 633,
+                line1: "பகுத்தலும் ஓம்பலும் பூப்போல் அகன்றார்த்",
+                line2: "தொகுத்தலும் ஆற்றுவோன் தூண்.",
+                tamilPorul:
+                    "கலங்கல் நீரிலிருந்து அழுக்கைப் பகுத்துப் பிரித்து, தூய நீரை ஓம்பிக் காத்து, நறுமணத்தால் பிரிந்த வண்டினத்தை மீண்டும் தொகுத்து இணைக்கும் முருங்கைப்பூவின் இயல்பைப் போல, பகைவரைப் பகுத்துப் பிரித்தலும், நண்பரை ஓம்பிக் காத்தலும், தம்மை விட்டு அகன்றாரை மீண்டும் தொகுத்து இணைத்தலும் ஆற்றுவோனே அரசுக்குரிய வலிய அமைச்சுத் தூணாவான்.",
+                meaning:
+                    "Reflecting the Moringa's clarifying power—separating murky dross, preserving pure water, and drawing stray pollinators back into harmony—he who is capable of dividing foes, cherishing allies, and reuniting those who became estranged stands as the true pillar of statecraft."
+            },
+            {
+                kuralNumber: 634,
+                line1: "ஆய்தலும் ஆய்ந்தே இயற்றலும் பூப்போலச்",
+                line2: "சாயாது கூறுதலும் மாண்பு.",
+                tamilPorul:
+                    "நிமிர்ந்து நிற்கும் தன் ஒற்றை வெள்ளிதழ் வழியாக வண்டுகளுக்கு ஐயமின்றித் தெளிவாக வழி காட்டித் துல்லியமாய்க் காய்விளைக்கும் முருங்கைப்பூவைப் போல, எதையும் கூர்ந்து ஆய்தலும், ஆய்ந்து தேர்ந்ததை உடனே இயற்றலும், இருதலைப் போக்கின்றிச் சாயாது உறுதிப்படக் கூறுதலும் ஆகிய மூன்றும் நிறைந்ததே அமைச்சின் மாண்பாகும்.",
+                meaning:
+                    "Lifting one unmistakable upright banner petal to guide visitors clearly without hesitation and swiftly turning pollination into slender pods, the Moringa blossom embodies decisive clarity. Probing thoroughly, executing what has been discerned, and speaking with unwavering firmness—these form true ministerial nobility."
+            },
+            {
+                kuralNumber: 635,
+                line1: "நெறியுணர்ந்து பூப்போல் நிறைவுரையோன் என்றும்",
+                line2: "குறியுணர்ந்தோன் ஆய்விற்கு நண்பு.",
+                tamilPorul:
+                    "முள்ளின்றி எக்காலத்தும் பூத்தும் காய்த்தும் உடலுக்கு ஆரோக்கியம் தரும் முருங்கைப்பூவைப் போல, அறநெறியை ஆழ உணர்ந்து, பக்குவப்பட்ட நிறைவுரையோனாகி, எந்நாளும் செயல்முடிக்கும் நுட்பக் குறியுணர்ந்தோனே அரசன் ஆலோசனை செய்யும் ஆய்விற்குரிய மெய்யான நண்பனாவான்.",
+                meaning:
+                    "Blooming thornlessly across every season to offer gentle nourishment whenever needed, the Moringa blossom stays reliably wholesome at all times. One who discerns righteous law, speaks measured, well-rounded words, and perceives the effective method at every juncture is the true partner for counsel."
+            },
+            {
+                kuralNumber: 636,
+                line1: "கல்வியும் கூரறிவும் பூப்போலக் கொண்டோரை",
+                line2: "வெல்நுணுக்கம் பாரிடை ஏது.",
+                tamilPorul:
+                    "இயற்கையான வறட்சி தாங்கும் ஆற்றலோடு நுட்பமான ஐந்தாதுப் பூவமைப்பையும் ஒருங்கே கொண்ட முருங்கைப்பூவைப் போல, நிறைந்த கல்வியோடு இயல்பான கூரறிவும் கொண்டோரை எதிர்த்து நிற்கும் வெல்நுணுக்கம் இவ்வுலகப் பாரிடை வேறு ஏது? ஒன்றுமில்லை.",
+                meaning:
+                    "Pairing natural dryland hardiness with intricate five-anther floral engineering, the Moringa overcomes harsh soils effortlessly. Before those who unite deep learning with sharp innate intellect like this blossom, what surpassing subtlety on earth can ever stand?"
+            },
+            {
+                kuralNumber: 637,
+                line1: "ஏட்டுநெறி தேர்ந்திட்ட பின்னரும் பூப்போல",
+                line2: "நாட்டுநெறி தேர்ந்தே புரி.",
+                tamilPorul:
+                    "தன் மரபு பூக்கும் விதியை மட்டும் பற்றாமல், அந்தந்த மண்ணின் வெப்பம், ஈரம், பருவமழை ஆகிய சூழலுக்கு ஏற்பப் பூப்பும் அரும்பும் அமைத்துத் தழைக்கும் முருங்கைப்பூவைப் போல, ஏட்டுநெறியாகிய நூல்விதிகளைத் தேர்ந்திட்ட பின்னரும், உலகியல் நாட்டுநெறியைத் தேர்ந்தே செயல்களைப் புரிக.",
+                meaning:
+                    "Rather than following a rigid timetable blind to drought or rain, the Moringa blossom continually adjusts its budding and flowering to live climate, soil moisture, and local pollinators. Even after mastering book-learned methods, discern the real living ways of the world and act accordingly like this flower."
+            },
+            {
+                kuralNumber: 638,
+                line1: "மன்னன் மதிசிதைப்போன் ஆயினும் பூவொக்கும்",
+                line2: "தன்னருகோன் நற்சொல் பொறுப்பு.",
+                tamilPorul:
+                    "புறக்கணிக்கப்பட்டாலும் கிளை வெட்டப்பட்டாலும் மீண்டும் துளிர்த்து நலந்தரும் பூவையும் காயையும் வழங்கத் தவறாத முருங்கைப்பூவை ஒக்கும் வகையில், மன்னன் அறிவுரையை ஏற்காமல் மதிசிதைப்போன் ஆயினும், தன்னருகோனாகிய அமைச்சன் அவனுக்கு உறுதி தரும் நற்சொல் உரைப்பதே அவனது மாறாப் பொறுப்பாகும்.",
+                meaning:
+                    "Even when neglected in dry yards or lopped back harshly, the Moringa sprouts anew without withholding its healing flowers and nutrient-rich pods. Even if a king rejects wise counsel and ruins understanding, speaking wholesome truth remains the unshaken responsibility of the bloom-like minister beside him."
+            },
+            {
+                kuralNumber: 639,
+                line1: "தீதுசூழ் பூப்புழுப்போல் சார்ந்தோனின் பாரினுள்",
+                line2: "மோதுபகை வெள்ளமே மேல்.",
+                tamilPorul:
+                    "வெளிப்புறப் புயற்காற்றையும் பூச்சிகளையும் தாங்கி நிற்கும் முருங்கை மரத்தை, அதன் மென்மையான தண்டினுள் மறைந்து அரிக்கும் ஒரே ஒரு பூப்புழு அழித்து வீழ்த்துவது போல, அரசனுக்குத் தீதுசூழ்ந்து அருகில் சார்ந்தோனைக் காட்டிலும், இப்பாரினுள் நேருக்குநேர் மோதுபகை வெள்ளம்போல் கோடிக்கணக்கில் இருப்பதே மேலாகும்.",
+                meaning:
+                    "While the Moringa tree braves fierce open winds across dry plains, a single hidden borer tunneling inside its soft flowering stem can fell the entire bough. In this world, an entire ocean of openly clashing enemies is far better than one evil-plotting advisor standing close beside you like a hidden pest inside the bloom."
+            },
+            {
+                kuralNumber: 640,
+                line1: "அங்கமைய ஆய்ந்திடினும் காயா மலரொப்பர்",
+                line2: "தங்குவலி குன்றும் அவர்.",
+                tamilPorul:
+                    "வரிசையாக அழகிய கொத்தில் அங்கமைய மலர்ந்தும், கருவுறும் உள்ளாற்றல் குன்றிய முருங்கை மலர்கள் காயாகாமல் பாதியிலேயே உதிர்ந்து போவதை ஒப்ப, எத்துணை ஒழுங்காக அங்கமைய ஆய்ந்திடினும், செயலை முடிக்கும் தங்குவலி குன்றும் அவர் எச்செயலையும் நிறைவுசெய்ய மாட்டார்.",
+                meaning:
+                    "Even along a neatly ordered Moringa flower stalk, blooms lacking fertile inner strength fall away unfulfilled without ever ripening into drumstick pods. No matter how systematically and cleanly they plan, those who fall short in abiding execution strength resemble un-fruiting blossoms—leaving every enterprise unfinished."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 65: சொல்வன்மை — சம்பங்கிப்பூ (Kurals 641–650)
+    // MILESTONE: 650 / 1,330 KURALS COMPLETED!
+    // ======================================================================
+    {
+        chapterNumber: 65,                      // Automatically loads images/65.jpg -> Pillar 02 -> Iyal 06 (அமைச்சியல்)
+        tamilTitle: "சொல்வன்மை — சம்பங்கிப்பூ",
+        chapterTitle: "Power in Speech (Eloquence) – The Tuberose Blossom",
+        flowerName: "The Tuberose Blossom (சம்பங்கிப்பூ)",
+        tamilSummary:
+            "சம்பங்கிப் பூப்போல் மொழிமாண்பே எம்மாண்புள் சேராத சீரென நிறுவி, வளமும் அழிவும் உரையாலே தோன்றும் தளர்வகற்றிப் பூப்போல் இயம்புக என எச்சரித்து, ஓர்ந்தாரை ஈர்க்கும் மலர்மணம்போல் ஓராரும் ஆர்வமுறப் பேசுவதே வாக்கென வரையறுத்து, மதியோர்ந்து மாலைப்பூப் போலுரைக்க பாரில் இதின்மேல் நெறிவளம் இன்றென உயர்த்தி, பூப்போல் மாற்றுமொழி அழிமொழி அற்றமை தேர்ந்து விழுமொழி மொழிக எனத் தெளிவித்து, நயக்க உரைத்தே அயலார்தம் சாரம் உயர்தூயோர் பூப்போல் பெறல் எனக் காட்டி, நவில்வலியன் கூசான் அயர்விலன் பூப்போல் கவிழ்த்தல் எவர்க்கும் கடிதென முழங்கி, பூப்போல் நயமாய்த் தொடருரைக்கத் தேர்ந்தோர் உறின் பார் கடுகியே பணியும் என உணர்த்தி, வெண்பூப்போல் தூய தொகுத்துரைத்தல் ஆற்றா இனமே மிகவுரைக்க நச்சுவர் எனச் சுட்டி, ஓதிப் புலப்படச் சாற்றா அவர் அலர்ந்தும் மணமிலாப் பூங்கொத்தே என நிறைவுசெய்யும் சம்பங்கிப்பூவின் வாழ்வியல் — தகுந்த காலம், ஒழுங்கான வரிசை, சுருக்கமான தூய்மை மற்றும் பிறர்க்குப் புலப்படும் தெளிவான வெளிப்பாடே உலகை வயப்படுத்தும் மெய்யான சொல்வன்மை என்பதைக் குறள்கள் 641–650 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified nocturnal-scent, sequential-spike, and pure-star designs of the Tuberose Blossom, Chapter 65 elevates eloquence from mere verbal fluency into disciplined, captivating clarity that moves the world. Excellence of speech stands as a treasure apart from every other category of wealth (641); since both prosperity and ruin stem from words, banish carelessness and speak with vigilance (642); true speech binds those who hear it while making even those who have not heard yearn to listen (643); speaking after discerning your listeners' readiness surpasses every other source of virtue and wealth (644); utter noble words only after verifying no counter-word can defeat them (645); speaking winsomely while gathering the finest essence from others' speech marks the lofty and spotless (646); a skilled, fearless, and untiring speaker cannot be toppled by anyone (647); the whole earth swiftly obeys those accomplished in speaking sweetly and in orderly sequence (648); only those incapable of concise, spotless expression crave to speak excessively (649); and scholars who cannot clearly expound what they have learned are nothing but a floral spike that has bloomed wide without a trace of fragrance (650).",
+        architecturalArc: [
+            {
+                range: "641–643",
+                phase: "Scent & Magnetism",
+                traits: "Incomparable Tuberose essence apart from all blooms • Fresh mid-stalk stars vs. drooping lower tubes • Long-range nocturnal fragrance drawing even unseen hearers"
+            },
+            {
+                range: "644–646",
+                phase: "Timing & Reciprocity",
+                traits: "Dusk fragrance timed strictly to waking pollinators • Enduring cut-stem perfume no rival scent defeats • Curved trumpets sharing nectar while receiving outside pollen"
+            },
+            {
+                range: "647–649",
+                phase: "Poise, Order & Brevity",
+                traits: "Tall unbending spike blooming steadily night after night • Strict upward floral sequence commanding swift action • A handful of spotless white stars perfuming whole courtyards"
+            },
+            {
+                range: "650",
+                phase: "Fragrant Expression",
+                traits: "Direct botanical mirror of Valluvar's scentless cluster—sealing eloquence as knowledge unfolded into unmistakable living fragrance"
+            }
+        ],
+        greenThinkingPrinciple:
+            "In nature, true communication never relies on loud volume or wasteful clutter—it depends on exact timing, clean signal purity, and unmistakable fragrance that serves both sender and listener alike. Just as the Tuberose saves its energy until dusk, opens its spotless white stars in calm upward sequence, and turns silent chemistry into a scent that guides life across the dark, human leadership moves hearts and heals communities when we trade noisy excess for concise, fearless, well-timed clarity.",
+        kurals: [
+            {
+                kuralNumber: 641,
+                line1: "சம்பங்கிப் பூப்போல் மொழிமாண்பே அம்மாண்பும்",
+                line2: "எம்மாண்புள் சேராத சீர்.",
+                tamilPorul:
+                    "மற்றெல்லா மலர்களின் மணத்திற்கும் அப்பாற்பட்டுத் தனிப்பெருமை பெற்று ஒளிரும் சம்பங்கிப் பூவைப் போல, உள்ளத்தைக் கவரும் மொழிமாண்பாகிய சொல்வன்மையே உயர்ந்த சீராகும்; அம்மாண்பும் உலகிலுள்ள வேறு எம்மாண்புள் அடங்கிச் சேராத தனிச்சீராகும்.",
+                meaning:
+                    "Standing apart in an aromatic realm untouched by ordinary blooms, the Tuberose blossom radiates an excellence all its own. Eloquence of speech resembling this flower is supreme distinction—a greatness not contained within any other category of excellence."
+            },
+            {
+                kuralNumber: 642,
+                line1: "வளமும் அழிவும் உரையாலே தோன்றும்",
+                line2: "தளர்வகற்றிப் பூப்போல் இயம்பு.",
+                tamilPorul:
+                    "ஒரு சம்பங்கித் தண்டில் புத்துணர்வோடு பூக்கும் வெண்மலர்கள் பொலிவையும், கவனியாது வாடித் தளர்ந்த கீழ்க்குழல்கள் சிதைவையும் காட்டுவது போல, வாழ்வின் வளமும் அழிவும் ஒருவரின் உரையாலே தோன்றும்; ஆதலால் பேச்சில் சோர்வுத் தளர்வகற்றித் தூய பூப்போல் விழிப்போடு இயம்புக.",
+                meaning:
+                    "Just as the Tuberose stalk displays vibrant freshness in its pristine white stars and decay in its drooping lower tubes, both prosperity and ruin arise directly from speech. Banish carelessness like an alert fresh bloom, and speak with unfailing vigilance."
+            },
+            {
+                kuralNumber: 643,
+                line1: "ஓர்ந்தாரை ஈர்க்கும் மலர்மணம்போல் ஓராரும்",
+                line2: "ஆர்வமுறப் பேசுவதே வாக்கு.",
+                tamilPorul:
+                    "அருகில் வந்து முகர்ந்து ஓர்ந்தாரை மயக்கி ஈர்ப்பதுடன், தொலைவில் இன்னும் முகர்ந்து ஓராரும் தன்னைத் தேடி வர ஆர்வமுறச் செய்யும் சம்பங்கி மலர்மணத்தைப் போல, கேட்டவரைப் பிணித்து ஈர்ப்பதுடன் கேளாரும் கேட்க ஆர்வமுறப் பேசுவதே மெய்யான வாக்காகும்.",
+                meaning:
+                    "Binding those nearby with velvet sweetness while drifting across the night air to make even distant people who have not yet smelled it long to draw near, Tuberose fragrance models true eloquence. Speaking so as to captivate listeners while making even those who have not heard yearn eagerly to listen—that alone is true speech."
+            },
+            {
+                kuralNumber: 644,
+                line1: "மதியோர்ந்து மாலைப்பூப் போலுரைக்க பாரில்",
+                line2: "இதின்மேல் நெறிவளம் இன்று.",
+                tamilPorul:
+                    "உச்சிவெயிலில் மணத்தை வீணாக்காமல் தன் இரவுத் தூதுவர்கள் விழிக்கும் அந்திவேளை அறிந்து மணம் பொழியும் மாலைப்பூவான சம்பங்கியைப் போல, கேட்போர் மதியோர்ந்து தகுதியறிந்து உரைக்க; இவ்வுலகப் பாரில் இதின்மேல் உயர்ந்த அறநெறியும் செல்வ வளமும் வேறொன்றும் இன்று.",
+                meaning:
+                    "Holding its precious aromatic oils in reserve through scorching noon and releasing full fragrance strictly at dusk when its listeners awaken, the evening-blooming Tuberose knows its audience. Discern the temper and readiness of your hearers and speak accordingly; upon this earth, neither virtue nor wealth stands higher than this."
+            },
+            {
+                kuralNumber: 645,
+                line1: "மொழிக விழுமொழி மாற்றுமொழி பூப்போல்",
+                line2: "அழிமொழி அற்றமை தேர்ந்து.",
+                tamilPorul:
+                    "பறித்த பின்னும் நாட்கள் பல கடந்தும் வேறெந்த மணத்தாலும் முறியடிக்க முடியாத தூய நறுமணத்தைப் பேணும் சம்பங்கிப் பூவைப் போல, தாம் பேசும் உயர்ந்த விழுமொழியை வென்று அழிக்கும் மாற்றுமொழியாகிய அழிமொழி வேறொன்றும் அற்றமையைத் தெளிவாகத் தேர்ந்து அறிந்த பின்னரே அம்மொழியை மொழிக.",
+                meaning:
+                    "Retaining an unmistakable, commanding purity of scent that no rival fragrance can easily overpower even long after cutting, the Tuberose models invincible utterance. Speak noble words only after thoroughly ascertaining that there exists no counter-word capable of defeating them."
+            },
+            {
+                kuralNumber: 646,
+                line1: "நயக்க உரைத்தே அயலார்தம் சாரம்",
+                line2: "உயர்தூயோர் பூப்போல் பெறல்.",
+                tamilPorul:
+                    "தன் வளைந்த வெண்ணிதழ்க் குழலால் வண்டினம் நயக்க இனிய தேன்வழங்கி, அயல்மலர்களிலிருந்து அவை கொணரும் மகரந்தச் சாரத்தைத் தாமும் பெற்றுக் கனிவளர் சம்பங்கிப் பூவைப் போல, பிறர் நயக்க இனிது உரைத்தே, அயலார் பேசும் சொற்களில் உள்ள நற்சாரத்தைப் பெறுதலே உயர்தூயோரின் நெறியாகும்.",
+                meaning:
+                    "Drawing visitors sweetly through graceful curved white trumpets while receiving the vital pollen-essence carried from outside blooms, the Tuberose unites giving with reception. Speaking so others delight to listen while gathering the finest essence from others' words—that is the conduct of the lofty and spotless."
+            },
+            {
+                kuralNumber: 647,
+                line1: "நவில்வலியன் கூசான் அயர்விலன் பூப்போல்",
+                line2: "கவிழ்த்தல் எவர்க்கும் கடிது.",
+                tamilPorul:
+                    "நிமிர்ந்த ஒரே நெடுந்தண்டில் இரவுக் காற்றுக்குக் கூசாமல் தளர்வின்றி அரும்புகளை அடுத்து அடுத்து மலர்த்தும் சம்பங்கிப் பூவைப் போல, சிறந்த நவில்வலியனாய், அவையில் கூசானாய், சிறிதும் அயர்விலனாய் நிற்பவனை வாதத்தில் வென்று கவிழ்த்தல் உலகில் எவர்க்கும் கடிதாகும்.",
+                meaning:
+                    "Rising straight along an unbending vertical spike and opening crisp fragrant stars night after night without flinching in the wind or growing weary, the Tuberose stands unshaken. One who is skilled in utterance, fearless in assembly, and tireless in mind—to topple such a speaker is impossible for anyone."
+            },
+            {
+                kuralNumber: 648,
+                line1: "கடுகியே பார்பணியும் பூப்போல் நயமாய்த்",
+                line2: "தொடருரைக்கத் தேர்ந்தோர் உறின்.",
+                tamilPorul:
+                    "அடியிலிருந்து உச்சிவரை வரிசையாகத் தொடர்ந்து மலர்ந்து நறுமணம் பரப்பும் சம்பங்கிப் பூவைப் போல, பொருள்நயமாயும் ஒழுங்கான வரிசையாயும் தொடருரைக்கத் தேர்ந்தோரை இவ்வுலகம் பெற்று உறின், இப்பார் முழுவதும் கடுகியே விரைந்து அவர் ஏவலுக்குப் பணியும்.",
+                meaning:
+                    "Opening pairs of sweet, fragrant white blossoms in strict upward order along its stalk so every visiting pollinator hastens to do its bidding, the Tuberose shows the sway of graceful order. If the world gains those accomplished in speaking sweetly and in orderly sequence, the entire earth swiftly obeys their command."
+            },
+            {
+                kuralNumber: 649,
+                line1: "மிகவுரைக்க நச்சுவர் வெண்பூப்போல் தூய",
+                line2: "தொகுத்துரைத்தல் ஆற்றா இனம்.",
+                tamilPorul:
+                    "நெருக்கமான களைகள் இன்றிச் சில தூய ஆறிதழ் வெண்பூக்களாலேயே முற்றம் முழுவதும் நறுமணம் நிரப்பும் சம்பங்கி வெண்பூவைப் போல, குற்றமற்ற தூய சொற்களைச் சுருக்கமாகத் தொகுத்துரைத்தல் ஆற்றாத இனத்தவரே, பொருளற்ற சொற்களை மிகவுரைக்க விரும்பி நச்சுவர்.",
+                meaning:
+                    "Perfuming an entire courtyard effortlessly with just a few spotless six-pointed snow-white blossoms rather than sprawling in noisy clutter, the Tuberose proves the power of concise purity. It is those incapable of delivering pure, concise words who crave to pour forth excessive speech."
+            },
+            {
+                kuralNumber: 650,
+                line1: "அலர்ந்தும் மணமிலாப் பூங்கொத்தே ஓதிப்",
+                line2: "புலப்படச் சாற்றா அவர்.",
+                tamilPorul:
+                    "கொத்தாக மலர்ந்து இரவு முழுவதும் நறுமணம் பரப்பும் சம்பங்கிப் பூங்கொத்திற்கு மாறாக, பல நூல்களை ஓதிக் கற்றிருந்தும் அவற்றைப் பிறர்க்குத் தெளிவாகப் புலப்படச் சாற்றாதவர், இதழ்விரிந்து அலர்ந்தும் சிறிதும் மணமிலா வெற்றுப் பூங்கொத்தே ஆவர்.",
+                meaning:
+                    "In stark contrast to the fragrant Tuberose spike that fills the night with unmistakable sweetness, those who have studied deeply yet fail to expound what they learned so others clearly understand are nothing more than a floral cluster that has bloomed wide yet yields not a trace of fragrance."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 66: வினைத்தூய்மை — பருத்திப்பூ (Kurals 651–660)
+    // ======================================================================
+    {
+        chapterNumber: 66,                      // Automatically loads images/66.jpg -> Pillar 02 -> Iyal 06 (அமைச்சியல்)
+        tamilTitle: "வினைத்தூய்மை — பருத்திப்பூ",
+        chapterTitle: "Purity in Action – The Indian Cotton Blossom",
+        flowerName: "The Indian Cotton Blossom (பருத்திப்பூ)",
+        tamilSummary:
+            "பருத்திப்பூப் போல்கேண்மை பொன்னாம் தொழிற்சீர் கருதிய யாவும் உறும் என நிறுவி, பழுதிலாப் பூப்போல் இசைநலம் ஈயாத் தொழில்நீக்கல் எந்நாளும் சால்பென உணர்த்தி, ஓங்குதல் நாடும் உளம் பூப்போல் கதிர்மங்கும் தீப்பணி நீங்குதல் வேண்டும் எனத் தெளிவித்து, கல்லொத்த பார்வை உளர் அல்லலில் ஆழினும் பூப்போலத் தாழ்வாற்றார் என உயர்த்தி, அந்தோ வருந்துவ ஆற்றற்க ஆற்றிடின் நொந்தபின் பூப்போல் விடல் என எச்சரித்து, அன்னை உணவின்மை நோக்கினும் பூப்போல நன்மதியோர் எள்தொழில் நீக்குக என உறுதிசெய்து, மாசொடு சேர்த்திட்ட செல்வத்தின் நல்லோர்தம் தூசுப்பூப் போலேழ்மை மேலென வரையறுத்து, ஒதுக்கிய தீதொழியார் பூப்புழுப்போல் ஆற்றின் முதிர்ந்தாலும் துயர் நல்கும் எனக் காட்டி, சுடக்கவர்ந்த யாவும் சுடப்பிரியும் பூப்போல் கெடநேர்ந்தும் தூய்து பின்னீயும் என நம்பிக்கையூட்டி, வஞ்சப்பொன் பூவொவ்வாக் காப்பே களிக்குடத்துள் தஞ்சமாய் வார்புனல் நேர் என நிறைவுசெய்யும் பருத்திப்பூவின் வாழ்வியல் — வஞ்சமும் பழியும் இல்லாத மாசற்ற வினைத்தூய்மையே தொடக்கத்தில் இடர் வரினும் இறுதியில் நிலைத்த புகழையும் வெண்பஞ்சு போன்ற தூய பயனையும் நல்கும் என்பதைக் குறள்கள் 651–660 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified unstained-boll, bud-shedding, and Day-2 blushing-closure designs of the Indian Cotton Blossom, Chapter 66 establishes that purity of means is the sole engine of lasting, honorable results. While good allies bring wealth, purity of action fulfills everything the heart desires (651); discarding deeds that yield neither renown nor goodness is constant nobility (652); a heart aspiring to greatness must strictly withdraw from deeds that dim its bright glory (653); those of rock-steadfast vision never stoop to degrading deeds even when plunged in distress (654); never commit deeds that bring regret—and if once committed, leave them behind decisively after tasting that pain (655); even witnessing one's own mother lacking food, cast away any deed despised by the wise (656); spotless poverty among the noble stands far above wealth amassed with stain and blame (657); forbidden evil performed despite warnings brings sorrow even when it ripens to apparent success (658); wealth seized by hurting others departs hurting oneself, whereas pure action yields lasting fruit afterward even if it suffers early loss (659); and hoarding deceit-earned gold equals pouring water for safekeeping into a raw, unbaked clay pot (660).",
+        architecturalArc: [
+            {
+                range: "651–653",
+                phase: "Pure Harvest & Radiance",
+                traits: "Spotless lint, oil & fodder from clean action • Aborting sterile buds to save sap • Shedding faded outer petals to guard bright white luster"
+            },
+            {
+                range: "654–656",
+                phase: "Steadfast Boundaries",
+                traits: "Dryland black-soil honesty without parasitism • Day-2 crimson closure refusing repeated error • Holding clean integrity even through stark dryland scarcity"
+            },
+            {
+                range: "657–659",
+                phase: "Unstained Value & Time",
+                traits: "Pure cloth-blossom simplicity outranking tainted wealth • Hidden boll-pest ruining even a fully swollen pod • Fallen petals giving way to pure white harvest afterward"
+            },
+            {
+                range: "660",
+                phase: "Sun-Hardened vs. Raw Clay",
+                traits: "Sun-cured woody cotton boll contrasting with water poured into a raw unbaked clay vessel—proving deceit dissolves its own container"
+            }
+        ],
+        greenThinkingPrinciple:
+            "No enterprise can produce clean outcomes from poisoned methods—just as toxic shortcuts contaminate soil and water even when short-term yields look large, unethical gains erode the very vessel meant to hold them. Just as the Indian Cotton blossom sheds unproductive buds early, seals its day-old bloom cleanly, and cures its woody boll under honest sunlight to yield spotless biodegradable fiber, human governance and commerce endure only when means and ends share the exact same purity.",
+        kurals: [
+            {
+                kuralNumber: 651,
+                line1: "பருத்திப்பூப் போல்கேண்மை பொன்னாம் தொழிற்சீர்",
+                line2: "கருதிய யாவும் உறும்.",
+                tamilPorul:
+                    "மாசற்ற வெண்பஞ்சும் எண்ணெய் வித்தும் தீவனமும் எனப் பல நலன்களைத் தூய வளமாய்த் தரும் பருத்திப்பூவைப் போல, சிறந்த நற்புறவுக் கேண்மை பொன்னாகிய செல்வ வளத்தைத் தரும்; ஆனால் தூய்மையான தொழிற்சீராகிய வினைத்தூய்மையோ ஒருவர் உள்ளத்தில் கருதிய யாவும் கைகூடி உறும்.",
+                meaning:
+                    "Ripening without blemish into pure snow-white lint, rich seed-oil, and nourishing fodder alike, the Cotton blossom reveals the complete bounty of clean action. Noble companionship yields golden prosperity; purity of action brings to pass everything the heart desires."
+            },
+            {
+                kuralNumber: 652,
+                line1: "பழுதிலாப் பூப்போல் இசைநலம் ஈயாத்",
+                line2: "தொழில்நீக்கல் எந்நாளும் சால்பு.",
+                tamilPorul:
+                    "காய்விளைவு தராத மலட்டு அரும்புகளைத் தாமாகவே உதிர்த்துத் தூய காய்களுக்கு மட்டும் உயிர்ச்சத்தைச் செலுத்தும் பழுதிலாப் பருத்திப்பூவைப் போல, உயர்ந்த இசையாகிய புகழையும் நலத்தையும் ஈயாத செயலைத் தொழில்நீக்கல் எந்நாளும் சான்றோர்க்குரிய சால்பாகும்.",
+                meaning:
+                    "Cleanly shedding unproductive buds rather than wasting vitality on fruitless growth, the unblemished Cotton blossom channels sap solely into worthy harvest. Casting away deeds that yield neither renown nor goodness is true nobility on every single day."
+            },
+            {
+                kuralNumber: 653,
+                line1: "நீங்குதல் பூப்போல் கதிர்மங்கும் தீப்பணி",
+                line2: "ஓங்குதல் நாடும் உளம்.",
+                tamilPorul:
+                    "தூய வெண்பஞ்சில் கறைபடியாதவாறு வாடிய புறவிதழ்களை விலக்கி ஒளிரும் பருத்திப்பூவைப் போல, வாழ்வில் மேன்மேலும் உயர்ந்து ஓங்குதல் நாடும் உளம், தன் புகழ்க்கதிர் மங்கும் தீப்பணிகளை விட்டு முற்றிலும் நீங்குதல் வேண்டும்.",
+                meaning:
+                    "Casting off faded outer petals cleanly so not a single stain dims the luminous white fiber forming inside its boll, the Cotton blossom guards its radiance fiercely. A heart aspiring to rise to greatness must withdraw completely from any wrongful deed that dims its bright glory."
+            },
+            {
+                kuralNumber: 654,
+                line1: "அல்லலில் ஆழினும் பூப்போலத் தாழ்வாற்றார்",
+                line2: "கல்லொத்த பார்வை உளர்.",
+                tamilPorul:
+                    "வறண்ட கரிசல் மண்ணின் கடும் வெம்மையிலும் ஒட்டுண்ணியாகவோ நச்சுச்செடியாகவோ தாழாமல் தன் தூய மலர்ச்சி நெறியைக் காக்கும் பருத்திப்பூவைப் போல, கலங்காத கல்லொத்த தெளிந்த பார்வை உளர், கடும் அல்லலில் ஆழினும் இழிவான தாழ்வாற்றார்.",
+                meaning:
+                    "Standing cleanly on parched black-cotton plains without ever resorting to parasitism or toxic shortcuts, the Cotton blossom preserves its pure nature under harsh trials. Those endowed with rock-steadfast clarity of vision will never commit degrading deeds, even when plunged deep into distress."
+            },
+            {
+                kuralNumber: 655,
+                line1: "அந்தோ வருந்துவ ஆற்றற்க ஆற்றிடின்",
+                line2: "நொந்தபின் பூப்போல் விடல்.",
+                tamilPorul:
+                    "ஒருநாள் மஞ்சள் நிறத்தில் மலர்ந்து மகரந்தம் சேர்ந்தவுடனே மறுநாள் செந்நிறமாகி மூடிக்கொண்டு முடிந்த செயலை மீண்டும் செய்யாமல் விலகும் பருத்திப்பூவைப் போல, \"அந்தோ!\" என்று பின்னால் வருந்துவவற்றை ஆற்றற்க; தவறி ஆற்றிடினும் அதனால் நொந்தபின் அத்தகு செயலைப் பூப்போல் முற்றிலும் விடல் வேண்டும்.",
+                meaning:
+                    "Flushing crimson and folding shut cleanly on its second day once its single blooming window closes—never repeating a spent act—the Cotton blossom models decisive restraint. Never commit deeds over which you must later grieve crying \"Alas!\"; and if once committed, after feeling that anguish, leave them behind completely like this blossom."
+            },
+            {
+                kuralNumber: 656,
+                line1: "அன்னை உணவின்மை நோக்கினும் பூப்போல",
+                line2: "நன்மதியோர் எள்தொழில் நீக்கு.",
+                tamilPorul:
+                    "ஈரமற்ற கடுங்கோடை வறட்சியிலும் பிறசெடியின் சத்தைக் களவாடாமல் தூய வெண்மையோடு மலரும் பருத்திப்பூவைப் போல, தன்னைப் பெற்ற அன்னையின் உணவின்மைத் துயரைக் கண்ணால் நோக்கினும், அறிவுசான்ற நன்மதியோர் இகழ்ந்து எள்ளும் தொழிலை ஒருபோதும் செய்யாமல் நீக்குக.",
+                meaning:
+                    "Enduring dryland scarcity without stealing another plant's sap or staining its pure yield, the Cotton blossom holds fast to integrity under stark want. Even if forced to look upon your own mother lacking food, cast away any deed despised by the wise-minded."
+            },
+            {
+                kuralNumber: 657,
+                line1: "மாசொடு சேர்த்திட்ட செல்வத்தின் நல்லோர்தம்",
+                line2: "தூசுப்பூப் போலேழ்மை மேல்.",
+                tamilPorul:
+                    "எளிய மண்ணில் வளர்ந்தாலும் மாசற்ற வெண்மையான ஆடையாகிய தூசு தரும் தூசுப்பூவான பருத்திப்பூவின் எளிமையைப் போல, பழிதரும் மாசொடு சேர்த்திட்ட பெருஞ்செல்வத்தைக் காட்டிலும், அறம் பிறழாத நல்லோர்தம் தூய ஏழ்மையே மிக மேலானதாகும்.",
+                meaning:
+                    "Growing humbly in plain dry earth yet yielding spotless white fabric free of blemish, this cloth-blossom proves that clean simplicity outshines tainted abundance. Far superior to wealth amassed with stain and blame is the spotless, cotton-pure poverty of the noble."
+            },
+            {
+                kuralNumber: 658,
+                line1: "ஒதுக்கிய தீதொழியார் பூப்புழுப்போல் ஆற்றின்",
+                line2: "முதிர்ந்தாலும் நல்கும் துயர்.",
+                tamilPorul:
+                    "பருத்திப்பூவின் கருவுக்குள் மறைந்து புகுந்த பூப்புழு உள்ளே அரிக்கையில், அக்காய் வெளியே முழுமையாக முதிர்ந்து வெடித்தாலும் கறைபட்டு இழப்பைத் தருவது போல, சான்றோர் ஒதுக்கிய தீய செயலை ஒழியாமல் ஆற்றின், அச்செயல் வெற்றியாய் முதிர்ந்தாலும் இறுதியில் துயரையே நல்கும்.",
+                meaning:
+                    "When a hidden pest invades a cotton blossom's core, even if the outer boll swells and matures to full size, splitting it open brings ruined lint and bitter loss. If those who refuse to abandon forbidden evil persist in performing it, even when the deed ripens to apparent success, it yields only sorrow."
+            },
+            {
+                kuralNumber: 659,
+                line1: "சுடக்கவர்ந்த யாவும் சுடப்பிரியும் பூப்போல்",
+                line2: "கெடநேர்ந்தும் பின்னீயும் தூய்து.",
+                tamilPorul:
+                    "மஞ்சள் இதழ்கள் வாடி உதிர்ந்து கெடநேர்ந்தாலும் உள்ளே காக்கப்பட்ட வெண்பஞ்சு பின்பு கனிந்து பலன் ஈயும் பருத்திப்பூவைப் போல, பிறர் நெஞ்சு சுடும்படி கவர்ந்த செல்வங்கள் யாவும் தம் நெஞ்சு சுடும்படியே நீங்கிப் பிரியும்; ஆனால் தூய்தாகிய அறச்செயல் தொடக்கத்தில் கெடநேர்ந்தாலும் பின்னாளில் நற்பலன் ஈயும்.",
+                meaning:
+                    "Even though the Cotton blossom's bright yellow petals wilt and fall away at first, its pure inner core ripens afterward into abundant white harvest. Everything seized by scorching others with pain will depart scorching oneself with pain; whereas that which is pure, even if loss befalls it now, yields rich fruit afterward."
+            },
+            {
+                kuralNumber: 660,
+                line1: "வஞ்சப்பொன் பூவொவ்வாக் காப்பே களிக்குடத்துள்",
+                line2: "தஞ்சமாய் வார்புனல் நேர்.",
+                tamilPorul:
+                    "வெயிலில் நன்கு உலர்ந்து இறுகிய பருத்திக்காய் தன் வெண்பஞ்சை மாசறக் காக்கும் இயல்பிற்கு ஒவ்வாமல், வஞ்சத்தால் ஈட்டிய வஞ்சப்பொன்னைச் சேர்த்துக் காப்பே, சுடப்படாத பச்சைக் களிமண் குடத்துள் பாதுகாப்பான தஞ்சமாய் நிலைத்திருக்கும் என்று எண்ணிப் புனலை வார்த்து வைப்பதற்கு நேராகும்.",
+                meaning:
+                    "Opposite to the sun-hardened Cotton boll that preserves its pure white treasure cleanly, amassing and hoarding deceit-earned gold is equal to pouring water for safekeeping into a raw, unbaked clay pot—dissolving vessel and store together."
+            }
+        ]
     }
 
 ];
