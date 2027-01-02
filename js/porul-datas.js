@@ -3653,6 +3653,266 @@ const PORUL_CHAPTERS_DATA = [
                     "Opposite to the sun-hardened Cotton boll that preserves its pure white treasure cleanly, amassing and hoarding deceit-earned gold is equal to pouring water for safekeeping into a raw, unbaked clay pot—dissolving vessel and store together."
             }
         ]
+    },
+
+    // ======================================================================
+    // CHAPTER 67: வினைத்திட்பம் — கிராம்புப் பூ (Kurals 661–670)
+    // ======================================================================
+    {
+        chapterNumber: 67,                      // Automatically loads images/67.jpg -> Pillar 02 -> Iyal 06 (அமைச்சியல்)
+        tamilTitle: "வினைத்திட்பம் — கிராம்புப் பூ",
+        chapterTitle: "Power in Action (Firmness in Execution) – The Clove Blossom",
+        flowerName: "The Clove Blossom (கிராம்புப் பூ)",
+        tamilSummary:
+            "கிராம்புப்பூப் போல்தொழில் திண்மை உளத்தூண் விராவாத ஏனைய வேறென நிறுவி, இடரொழித்தல் நேர்ந்தபின் சாயாமை பூப்போல் திடமதியோர் ஈர்நெறிப் பாங்கென உணர்த்தி, நிறைவினில் மொட்டாய் மறைத்தாற்றல் வீரம் குறைவினில் தீராத் துயரென எச்சரித்து, மொழிதலே பாரோர்க்கும் நொய்தாம் பூப்போல் மொழிந்தவாறு முடிப்பே கடிதெனத் தெளிவித்து, சால்புற்று மேலோர் தொழில்திண்மை பூப்போலக் கோலுற்று மன்னன் நினைப்பாகும் என உயர்த்தி, உன்னியோர் பூப்போல் மன்னியர் உறின் உன்னிய போலே அடைகுவர் என முழங்கி, அமைப்பால் இகழாமை நன்றாம் மலர்போல் சுமைத்தேர் முளையொப்பார் உண்டெனக் காட்டி, மயங்காது தேர்ந்த பணியை மலர்போல் தயங்காது தாழ்த்தாமல் ஆற்றுக என வழிகாட்டி, கவலை மிகப்புகினும் பூப்போல் உவகை விளைக்கும் தொழில் முனைக என ஊக்குவித்து, எத்திறமும் கொண்டாலும் பூப்போல் பணித்திண்மை நத்தாரை பார் நத்தாது என நிறைவுசெய்யும் கிராம்புப் பூவின் வாழ்வியல் — மனவுறுதியே செயலின் ஆணிவேர்; ரகசியக் காப்பும், சொன்னதைச் செய்து முடிக்கும் திடமும், தாமதமில்லாத துணிவுமே சிறிய உருவையும் தேர்ச்சக்கர அச்சாணியாக்கும் மெய்யான வினைத்திட்பம் என்பதைக் குறள்கள் 661–670 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified nail-firm, sealed-bud, and potent-essence designs of the Clove Blossom, Chapter 67 proves that unshakeable mental resolve is the true axle of all achievement. Firmness in action is simply the inner pillar of the mind, and everything else is extraneous (661); steering clear of ruinous failure and standing unbroken if hardship strikes form the twofold way of the steadfast (662); keeping plans concealed like a tight bud until completion is true prowess, whereas premature exposure midway brings irremediable sorrow (663); speaking is easy for all, while carrying a task to completion exactly as promised is rare and hard (664); the steadfast execution of distinguished people naturally reaches the sovereign and lives in cherished remembrance (665); planners attain everything precisely as conceived if they prove unshaken and resolute (666); never despise anyone for small outward stature, for the world holds quiet giants who act as the tiny linchpin to a massive chariot (667); execute clearly discerned work without wavering and without delay (668); even when heavy sorrow presses in, strive boldly in work that yields lasting joy (669); and despite every other endowment, the world sets no value on those who do not cherish firmness in action (670).",
+        architecturalArc: [
+            {
+                range: "661–663",
+                phase: "Core Pillar & Sealed Bud",
+                traits: "Concentrated eugenol oil giving nail-like firmness • Unyielding potency before and after sun-drying • Sealed crimson bud preserving essence until peak completion"
+            },
+            {
+                range: "664–666",
+                phase: "Promise, Crown & Resolve",
+                traits: "Ordered green-amber-crimson ripening fulfilling nature's word • Royal-court spice prized by sovereigns • Unwavering bud realizing its exact intended potency"
+            },
+            {
+                range: "667–669",
+                phase: "Linchpin, Focus & Joy",
+                traits: "Tiny nail-shaped blossom mirroring the massive chariot's linchpin • Upright clusters ripening without delay • Scorching drying transformed into soothing healing joy"
+            },
+            {
+                range: "670",
+                phase: "World's True Measure",
+                traits: "Prized strictly for bud-firmness over mere foliage—sealing execution resolve as what the earth truly values"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Durable impact in nature rarely comes from loud bulk or half-finished bursts—it comes from concentrated structural integrity that stays sealed until ripe and endures harsh seasons without losing its vital core. Just as a single tiny Clove bud locks potent healing oil inside a nail-firm calyx, ripens steadily without haste or hesitation, and outlasts drying heat to nourish humanity for years, wise stewardship turns clear intention into lasting planetary benefit only through patient, unshakeable follow-through.",
+        kurals: [
+            {
+                kuralNumber: 661,
+                line1: "கிராம்புப்பூப் போல்தொழில் திண்மை உளத்தூண்",
+                line2: "விராவாத ஏனைய வேறு.",
+                tamilPorul:
+                    "உள்ளே செறிந்த ஆற்றல் எண்ணெயின் வலிமையாலேயே புறத்தே ஆணிபோல் உறுதியாய்த் திகழும் கிராம்புப்பூவைப் போல, செயலின் திண்மையாகிய தொழில்திண்மை என்பது ஒருவரின் உள்ளத்தில் ஊன்றிய உளத்தூண் (மனவுறுதி) ஆகும்; அதனுள் விராவாத ஏனைய யாவும் இதனினும் வேறானவையே.",
+                meaning:
+                    "Standing nail-firm on its woody stem solely through the dense essential oil concentrated at its core, the Clove blossom reveals where true strength originates. Firmness in action is nothing other than the steadfast pillar of the mind; all other factors that do not mingle with it are extraneous."
+            },
+            {
+                kuralNumber: 662,
+                line1: "இடரொழித்தல் நேர்ந்தபின் சாயாமை பூப்போல்",
+                line2: "திடமதியோர் ஈர்நெறிப் பாங்கு.",
+                tamilPorul:
+                    "முதிர்வதற்கு முன் சிதையாமல் தன் ஆற்றலைக் காத்துக்கொண்டு, உலர்ந்து காய்ந்த பின்னும் தன் வீரியம் சாயாது நிலைக்கும் கிராம்புப்பூவைப் போல, கெடுதி தரும் இடரொழித்தலும், அத்தகைய இடர் நேர்ந்தபின் உள்ளம் சாயாமையும் ஆகிய இவ்விரண்டுமே திடமதியோர் கடைப்பிடிக்கும் ஈர்நெறிப் பாங்காகும்.",
+                meaning:
+                    "Avoiding premature rupture before ripening and never softening or losing its fiery potency even after scorching sun-drying, the Clove blossom embodies steadfast discipline. Steering clear of ruinous failure and refusing to collapse even when hardship strikes—this twofold way is the principled course of the steadfast-minded."
+            },
+            {
+                kuralNumber: 663,
+                line1: "நிறைவினில் மொட்டாய் மறைத்தாற்றல் வீரம்",
+                line2: "குறைவினில் தீராத் துயர்.",
+                tamilPorul:
+                    "உரிய சிவப்பு முதிர்வு நிறைவினில் வரும்வரை விரியாமல் இறுகிய மொட்டாய் தன் நறுமண எண்ணெயை உள்ளே மறைத்துக் காக்கும் கிராம்பு மொட்டைப் போல, செயல் முடியும் நிறைவினில் மட்டுமே பிறர்க்குத் தெரியுமாறு மறைத்து ஆற்றுதலே மெய்யான வீரமாகும்; முற்றுப்பெறா குறைவினில் நடுவே வெளிப்பட்டுப் போனால் அது தீராத் துயரையே தரும்.",
+                meaning:
+                    "Sealing its precious aromatic oil tightly inside an unopened crimson bud until peak maturity—for splitting open prematurely midway wastes its entire essence—the Clove bud teaches strategic concealment. Acting concealed like this closed bud so the work reveals itself only at completion is true prowess; exposure midway in incompleteness brings irremediable sorrow."
+            },
+            {
+                kuralNumber: 664,
+                line1: "மொழிதலே பாரோர்க்கும் நொய்தாம் கடிதே",
+                line2: "மொழிந்தவாறு பூப்போல் முடிப்பு.",
+                tamilPorul:
+                    "பச்சையிலிருந்து பொன்னிறமாகி ஆழ்ந்த சிவப்புப் பூவாய் மாறித் தன் முழு ஆற்றலைத் திரட்டி முடிக்கும் கிராம்புப்பூவைப் போல, ஒரு செயலை இவ்வாறு செய்வோம் என வாயால் மொழிதலே இப்புவிப் பாரோர்க்கும் மிக எளிதான நொய்தாம்; ஆனால் தாம் மொழிந்தவாறே அதனைச் செய்து முடிப்பதாகிய முடிப்பே மிகவும் கடிதாகும்.",
+                meaning:
+                    "Advancing faithfully through every ripening stage—from green to amber to potent crimson—until its substance is fully sealed, the Clove blossom delivers on its promise. Merely speaking is light and easy for everyone upon this earth; carrying a deed to completion like this bloom in the exact manner spoken is hard indeed."
+            },
+            {
+                kuralNumber: 665,
+                line1: "சால்புற்று மேலோர் தொழில்திண்மை பூப்போலக்",
+                line2: "கோலுற்று மன்னன் நினைப்பு.",
+                tamilPorul:
+                    "தன் வீரிய மணத்தாலும் மருத்துவ மாண்பாலும் அரசவைகளிலும் மன்னர் கைகளிலும் உயர்ந்த மதிப்புடன் போற்றப்படும் கிராம்புப்பூவைப் போல, உயர்ந்த சால்புற்று மேன்மையடைந்த மேலோரின் தொழில்திண்மை, செங்கோல் ஆட்சியாகிய கோலுற்று மன்னனின் உள்ளத்திலும் சான்றோர் நெஞ்சிலும் மாறா நினைப்பாகப் போற்றப்படும்.",
+                meaning:
+                    "Cherished across royal courts and prized in sovereign hands for its unmatched fragrance and enduring potency, the Clove blossom naturally reaches the throne. The steadfast action-firmness of illustrious, noble people likewise reaches the royal sceptre and abides in the sovereign's cherished remembrance."
+            },
+            {
+                kuralNumber: 666,
+                line1: "உன்னிய போலே அடைகுவர் உன்னியோர்",
+                line2: "மன்னியர் பூப்போல் உறின்.",
+                tamilPorul:
+                    "காற்றும் வெயிலும் சூழ்ந்தபோதும் தன் இயல்பான வடிவமும் ஆற்றலும் பிறழாமல் நிலைத்துத் தாம் உருவான நோக்கத்தை முழுமையாய் நிறைவேற்றும் கிராம்புப்பூவைப் போல, செயலைத் திட்டமிட்டு உன்னியோர், தம் உள்ளத்தில் நிலைத்து நிற்கும் மன்னியராகிய உறுதியாளராய் உறின், தாம் உன்னிய போலே அப்படியே அடைகுவர்.",
+                meaning:
+                    "Holding unwaveringly to its inner design through rain and sun until every bud attains its exact intended strength, the Clove blossom proves the law of resolve. Those who conceive a purpose will attain everything precisely as they conceived it, if they stand steadfast and unshaken like this blossom."
+            },
+            {
+                kuralNumber: 667,
+                line1: "அமைப்பால் இகழாமை நன்றாம் மலர்போல்",
+                line2: "சுமைத்தேர் முளையொப்பார் உண்டு.",
+                tamilPorul:
+                    "வடிவத்தில் மிகச்சிறிய ஆணிபோல் தோன்றினும் பேருணவுகளையும் மருந்துகளையும் வழிநடத்தும் பெரும் ஆற்றல் கொண்ட கிராம்பு மலரைப் போல, ஒருவரின் புற அமைப்பால் சிறியவரென இகழாமை நன்றாம்; ஏனெனில், மிகப்பெரிய சுமைத்தேரைத் தாங்கிச் செலுத்தும் சிறிய இருசு முளையொப்பார் இவ்வுலகில் உண்டு.",
+                meaning:
+                    "Barely an inch long in its modest nail-like silhouette yet anchoring potent medicines and entire culinary traditions, the Clove blossom defies judging by scale. It is good never to despise anyone for their small outward build; for in this world there exist people—like this tiny blossom—who resemble the small linchpin holding up a massive, heavily laden chariot."
+            },
+            {
+                kuralNumber: 668,
+                line1: "மயங்காது தேர்ந்த பணியை மலர்போல்",
+                line2: "தயங்காது தாழ்த்தாமல் ஆற்று.",
+                tamilPorul:
+                    "கிளையின் நுனியில் நிமிர்ந்து நின்று பருவம் தவறாமல் அடுத்து அடுத்து முதிர்ந்து செம்மையுறும் கிராம்பு மலரைப் போல, உள்ளம் கலங்கி மயங்காது தெளிவாய்த் தேர்ந்த பணியை, சிறிதும் தயங்காது காலம் தாழ்த்தாமல் விரைந்து ஆற்றுக.",
+                meaning:
+                    "Standing straight and upright at the branch tips, ripening steadily from green to crimson without hesitation or missed seasons, the Clove blossom wastes no moment. Execute the task you have discerned with an unconfused mind like this bloom—without wavering and without procrastinating."
+            },
+            {
+                kuralNumber: 669,
+                line1: "கவலை மிகப்புகினும் பூப்போல் முனைக",
+                line2: "உவகை விளைக்கும் தொழில்.",
+                tamilPorul:
+                    "வெயிலில் உலர்த்தப்படும் கடும் வெம்மையைத் தாங்கி இறுகியும் முடிவில் வலிநீக்கி நறுமண உவகை விளைக்கும் கிராம்புப்பூவைப் போல, இடர் தரும் கவலை மிகப்புகினும் மனம் தளராமல், இறுதியில் இனிய உவகை விளைக்கும் தொழிலைத் துணிவோடு முனைந்து ஆற்றுக.",
+                meaning:
+                    "Enduring scorching tropical sun-drying without losing its vital heart so that it yields soothing relief and aromatic delight afterward, the Clove blossom turns harsh trial into joy. Even if heavy sorrow presses in upon you, strive boldly like this blossom in the work that brings forth lasting joy."
+            },
+            {
+                kuralNumber: 670,
+                line1: "எத்திறமும் கொண்டாலும் பூப்போல் பணித்திண்மை",
+                line2: "நத்தாரை நத்தாது பார்.",
+                tamilPorul:
+                    "செழிப்பான கிளைகளும் பசுமை இலைகளும் கொண்டிருப்பினும் ஆணிபோன்ற கிராம்புப்பூவின் திண்மையான நறுமண வீரியத்திற்காகவே உலகு அதனைப் போற்றுவது போல, மற்ற எத்திறமும் கொண்டாலும், பூப்போன்ற பணித்திண்மையை விரும்பி நத்தாரை இவ்வுலகப் பார் ஒருபோதும் விரும்பி நத்தாது.",
+                meaning:
+                    "Just as the world prizes the Clove tree strictly for the dense, nail-firm aromatic potency of its buds rather than mere leafy breadth, even if people possess every other kind of strength, the earth will never cherish those who fail to cherish firmness in action like this blossom."
+            }
+        ]
+    },
+
+    // ======================================================================
+    // CHAPTER 68: வினைசெயல்வகை — சரக்கொன்றைப்பூ (Kurals 671–680)
+    // ======================================================================
+    {
+        chapterNumber: 68,                      // Automatically loads images/68.jpg -> Pillar 02 -> Iyal 06 (அமைச்சியல்)
+        tamilTitle: "வினைசெயல்வகை — சரக்கொன்றைப்பூ",
+        chapterTitle: "Modes of Action (Method in Execution) – The Golden Shower Blossom",
+        flowerName: "The Golden Shower Blossom (சரக்கொன்றைப்பூ)",
+        tamilSummary:
+            "சரக்கொன்றை போலாய்வின் எல்லை உரமே உரங்கொண்டும் பிந்துதல் கேடென நிறுவி, நீட்டுக நீட்டிப் புரிபவை நீட்டாது பூப்போல் பணி நீட்டற்க எனக் காலநேர்த்தி உணர்த்தி, இயலுங்கால் பூப்போல் பணிசீரே அற்றேல் நயவழி தேர்ந்தே புரிக என நெகிழ்வு காட்டி, பூப்போல் நிறையாத தொழில்செற்றம் எஞ்சல் அழலெஞ்சல் நேராய்ச் சுடும் என எச்சரித்து, வளந்துணை வேளை பணிகளம் பூப்போல் தெளிவாகத் தேர்ந்தே தொடங்குக என ஐந்துறுப்பு வரையறுத்து, நிறைவும் இடர்களும் பூப்போல் கனிந்தால் உறுவிளைவும் ஓர்ந்தே முயல்க என வழிகாட்டி, தகுதொழில் ஆற்றுவான் ஆய்நெறி பூப்போல் அகமறிவோன் நெஞ்சம் பெறல் எனத் தெளிவித்து, பணியால் பணியாக்கிப் பூப்போல் விளைத்தல் மணிக்களிறால் வன்களிறைக் கட்டென முழங்கி, அன்பர்க்குப் பூநலம் ஆற்றலின் முந்தியதே ஒன்றாரை ஒன்றப் பிணைப்பென முன்னுரிமை சுட்டி, புலஞ்சிறியோர் நெஞ்சுலைதல் கூசி மலர்போல் வலியார்தாள் வாய்த்திடின் சார்பென நிறைவுசெய்யும் சரக்கொன்றைப்பூவின் வாழ்வியல் — துல்லியமான காலம், ஐந்து கூறுகளின் தெளிவான ஆய்வு, ஒரு செயலால் மற்றொரு செயலை முடிக்கும் நுட்பம் மற்றும் பணிவான கூட்டமைப்பே வெற்றிகரமான வினைசெயல்வகை என்பதைக் குறள்கள் 671–680 வழியே மெய்ப்பிக்கிறது.",
+        summary:
+            "Across ten verified heterantherous, peak-summer, and cascading-cluster designs of the Golden Shower Blossom, Chapter 68 maps the exact science of strategic execution. Deliberation culminates in firm resolve, after which delay brings ruin (671); hold back patiently on deeds needing reflection, yet never delay work demanding swift action (672); act directly wherever feasible, and pivot to the most viable alternative route whenever blocked (673); unfinished remnants of work or hostility reignite and destroy like leftover embers of fire (674); begin only after weighing resources, means, time, the work itself, and place with crystal clarity (675); examine completion effort, obstacles, and eventual yield before committing (676); grasp the inner insight of a true domain expert before executing complex work (677); leverage one task to accomplish another, like using a trained royal elephant to bind a wild one (678); prioritize winning over and uniting the unallied even ahead of favoring old friends (679); and rulers of small domains, guarding their people from panic, wisely align in humble shelter with greater strength when an opening arises (680).",
+        architecturalArc: [
+            {
+                range: "671–673",
+                phase: "Decision, Speed & Pivot",
+                traits: "Silent dormancy into decisive golden burst • Patient cool-season pause vs. swift summer bloom • Pivoting from foliage to golden racemes in dry heat"
+            },
+            {
+                range: "674–676",
+                phase: "Completion & Five Pillars",
+                traits: "Hard sealed cylindrical pod leaving zero unfinished flaw • Five luminous golden petals aligning wealth, means, time, task & place • Weighing raceme effort, summer heat & rich seed harvest"
+            },
+            {
+                range: "677–679",
+                phase: "Expertise, Leverage & Reach",
+                traits: "Buzz-pollination tuned to specialist bees • Three-tier heteranthery turning feeding into pollination (elephant-by-elephant) • Golden curtains winning over distant unallied pollinators"
+            },
+            {
+                range: "680",
+                phase: "Wise Humble Alignment",
+                traits: "Delicate golden blossoms bowing gracefully along a sturdy overarching bough—surviving summer storms through timely alliance"
+            }
+        ],
+        greenThinkingPrinciple:
+            "Nature never wins through brute force or reckless haste—it wins through timing, adaptive strategy, and elegant leverage where a single movement serves multiple living goals at once. Just as the Golden Shower waits calmly through lean months, aligns five-petaled clarity with peak summer light, turns feeding anthers into pollination leverage, and finishes every bloom into a sealed seed-pod without leaving loose ends, sustainable stewardship succeeds when clear planning meets disciplined, zero-waste execution.",
+        kurals: [
+            {
+                kuralNumber: 671,
+                line1: "சரக்கொன்றை போலாய்வின் எல்லை உரமே",
+                line2: "உரங்கொண்டும் பிந்துதல் கேடு.",
+                tamilPorul:
+                    "பருவம் வரும்வரை அமைதியாய் ஆயத்தமாகி, வேனில் தீர்மானம் வாய்த்தவுடன் தயக்கமின்றிப் பொன்மழையாய்ப் பூத்துக் குலுங்கும் சரக்கொன்றையைப் போல, ஆராய்வின் இறுதி எல்லை உறுதியான உரமாகிய துணிவே; அவ்வுரங்கொண்ட பின்னரும் செயலில் பிந்துதல் வாழ்விற்குக் கேடாகும்.",
+                meaning:
+                    "Preparing quietly until summer's hour arrives and then erupting cleanly into cascading golden showers without a moment's hesitation, the Cassia fistula blossom embodies decisive execution. The true culmination of deliberation is firm resolve; even after reaching that resolve, lagging behind brings ruin."
+            },
+            {
+                kuralNumber: 672,
+                line1: "நீட்டுக நீட்டிப் புரிபவை நீட்டற்க",
+                line2: "நீட்டாது பூப்போல் பணி.",
+                tamilPorul:
+                    "குளிர்காலத்தில் இலைகளை உதிர்த்து அமைதியாகக் காத்திருந்து, சித்திரை வெயில் எழுந்தவுடன் சற்றும் தாமதிக்காமல் சரஞ்சரமாய்ப் பூக்கும் சரக்கொன்றைப் பூவைப் போல, காலம் நீட்டி ஆய்ந்து புரிய வேண்டியவற்றை நீட்டுக; ஆனால் நீட்டாது விரைந்து ஆற்ற வேண்டிய பணியை ஒருபோதும் நீட்டற்க.",
+                meaning:
+                    "Waiting patiently through cool months without rushing its buds, yet bursting instantly into golden cascades the moment dry summer opens its pollinator window, the Golden Shower masters two speeds of action. Delay deeds that require patient deliberation; never delay a task that must be executed swiftly like this blossom."
+            },
+            {
+                kuralNumber: 673,
+                line1: "இயலுங்கால் பூப்போல் பணிசீரே அற்றேல்",
+                line2: "நயவழி தேர்ந்தே புரி.",
+                tamilPorul:
+                    "மழையும் வளமும் இயலுங்கால் பசுமைத் தழையாலும், கடும் கோடையில் இலைவளம் அற்றேல் பொன்மலர்ச் சரங்களாலும் தன் உயிர்நெறியை வெல்லும் சரக்கொன்றைப் பூவைப் போல, இயலுங்கால் எங்கும் பணியாற்றுதலே சீராகும்; அங்ஙனம் இயலாதேல் செல்லத்தக்க நயவழியைத் தேர்ந்தே அதனைப் புரிக.",
+                meaning:
+                    "Thriving in lush green foliage when rains permit, and pivoting seamlessly into leafless golden flower cascades when intense heat blocks ordinary growth, the Golden Shower always finds a workable route. Wherever direct execution is feasible, acting is excellent like this bloom; where it is not, discern the fitting alternative path and carry it through."
+            },
+            {
+                kuralNumber: 674,
+                line1: "தொழில்செற்றம் பூப்போல் நிறையாத எஞ்சல்",
+                line2: "அழலெஞ்சல் நேராய்ச் சுடும்.",
+                tamilPorul:
+                    "கருவுற்ற ஒவ்வொரு மலரையும் முற்றுமாக இறுகிய கொன்றைக் காயாக்கி விதைகளைப் பாதுகாத்து நிறைவுசெய்யும் சரக்கொன்றைப் பூவைப் போலன்றி, முற்றுப்பெற்று நிறையாத தொழிலின் எஞ்சலும் செற்றமாகிய பகையின் எஞ்சலும், அணைக்காது விட்ட தீயின் அழலெஞ்சல் மீண்டும் பற்றியெரிவதற்கு நேராய்ச் சுட்டு அழிக்கும்.",
+                meaning:
+                    "Unlike the Golden Shower blossom that carries each pollinated flower cleanly to completion inside a hard, sealed cylindrical seed-pod without leaving its work half-done, the unfinished remnant of a task or of hostility—just like a leftover ember of fire—reignites and burns everything down."
+            },
+            {
+                kuralNumber: 675,
+                line1: "வளந்துணை வேளை பணிகளம் பூப்போல்",
+                line2: "தெளிவாகத் தேர்ந்தே தொடங்கு.",
+                tamilPorul:
+                    "தன் ஐந்து பொன்னிதழ்களையும் வெயில் வெளிச்சத்தில் தெளிவாக விரித்து, உள்வளம், தேனீத் துணை, சித்திரை வேளை, மகரந்தப் பணி, விரிந்த மரக்களம் அனைத்தையும் ஒருங்கிணைத்து மலரும் சரக்கொன்றைப் பூவைப் போல, வளம், துணைக்கருவி, வேளை, பணி, களம் ஆகிய ஐந்தையும் ஐயமின்றித் தெளிவாகத் தேர்ந்தே செயலைத் தொடங்குக.",
+                meaning:
+                    "Opening its five luminous golden petals cleanly into bright sunlight—aligning inner sap-capital, bee allies, summer timing, pollination work, and open canopy space—the Golden Shower leaves nothing to fog or chance. Begin an enterprise only after thoroughly discerning resources, means, time, the work itself, and the field of action with total clarity like this bloom."
+            },
+            {
+                kuralNumber: 676,
+                line1: "நிறைவும் இடர்களும் பூப்போல் கனிந்தால்",
+                line2: "உறுவிளைவும் ஓர்ந்தே முயல்.",
+                tamilPorul:
+                    "நெடிய மலர்ச்சரங்களைத் தாங்கும் உழைப்பு நிறைவையும், கடும் கோடை வெப்ப இடர்களையும், முடிவில் பொன்மழையாய்க் கனிந்து பெறும் வளமான விதை விளைவையும் ஒருங்கே ஈடுசெய்து மலரும் சரக்கொன்றைப் பூவைப் போல, செயலின் நிறைவு முயற்சி, வழி இடர்கள், அது கனிந்தால் பெறும் உறுவிளைவு ஆகிய மூன்றையும் ஓர்ந்தே முயல்க.",
+                meaning:
+                    "Balancing the effort required to suspend heavy floral racemes, the hazards of blistering dry winds, and the rich harvest of pollen and enduring seed-pods reaped upon ripening, the Golden Shower weighs every outcome before committing. Undertake an enterprise only after weighing the completion effort, the obstacles along the way, and the great harvest attained upon its ripening."
+            },
+            {
+                kuralNumber: 677,
+                line1: "தகுதொழில் ஆற்றுவான் ஆய்நெறி பூப்போல்",
+                line2: "அகமறிவோன் நெஞ்சம் பெறல்.",
+                tamilPorul:
+                    "தன் வளைந்த தாதுக்குழல்களின் உள்நுட்பத்தை அதிர்வால் திறக்கும் வண்டுகளின் இயல்புக்கு ஏற்பவே அமைந்திருக்கும் சரக்கொன்றைப் பூவைப் போல, தகுதொழில் ஆற்றுவான் பின்பற்ற வேண்டிய ஆய்நெறி, அத்தொழிலின் உள்ளார்ந்த நுட்பத்தை அகமறிவோனின் நெஞ்சக் கருத்தைப் பெறுவதே ஆகும்.",
+                meaning:
+                    "Engineered specifically around the exact buzz-pollination rhythm of carpenter bees that understand how to unlock its tubular anthers, the Golden Shower aligns with true domain experts. The proper, discerning method for one executing an important task is to grasp the inner mind of one who truly knows its core workings."
+            },
+            {
+                kuralNumber: 678,
+                line1: "பணியால் பணியாக்கிப் பூப்போல் விளைத்தல்",
+                line2: "மணிக்களிறால் வன்களிறைக் கட்டு.",
+                tamilPorul:
+                    "தன் நடுத்தாதுகள் தேனீக்கு உணவளிக்கும் ஒரு பணியாலேயே, நீண்டு வளைந்த புறத்தாதுகள் அதன் முதுகில் மகரந்தம் சேர்க்கும் மறுபணியையும் ஒருங்கே விளைவிக்கும் சரக்கொன்றைப் பூவைப் போல, ஒரு பணியால் மற்றொரு பணியை ஆக்கி விளைத்தல், பழக்கிய மணிக்களிறால் காட்டு வன்களிறைப் பிடித்துக் கட்டுவதற்கு ஒப்பாகும்.",
+                meaning:
+                    "Deploying its central feeding anthers to engage visiting bees (one act) so its long, curved outer sickle-stamens simultaneously brush fertile pollen onto their backs for the next flower (a second act), the Golden Shower turns one movement into twin victory. Accomplishing a second task through the execution of a first like this blossom is like capturing and binding a wild bull-elephant by means of a trained royal elephant."
+            },
+            {
+                kuralNumber: 679,
+                line1: "அன்பர்க்குப் பூநலம் ஆற்றலின் முந்தியதே",
+                line2: "ஒன்றாரை ஒன்றப் பிணைப்பு.",
+                tamilPorul:
+                    "தன் கிளையில் தங்கும் பழைய உயிர்களுக்கு ஊட்டம் அளிப்பதைவிட, தொலைவில் பறந்து செல்லும் புதிய வண்டினங்களைப் பொன்மழை ஒளியால் விரைந்து ஈர்த்துத் தன்னோடு பிணைத்துக்கொள்ளும் சரக்கொன்றைப் பூவைப் போல, ஏற்கனவே உள்ள அன்பர்க்குப் பூநலம் ஆற்றுவதைக் காட்டிலும், தன்னோடு ஒன்றாரை விரைந்து ஒன்றப் பிணைப்பதே முந்தியதாகும்.",
+                meaning:
+                    "Flashing brilliant golden curtains across bare summer branches to swiftly draw and bind unallied passing pollinators rather than merely tending settled residents, the Golden Shower prioritizes expanding harmony. Even more urgent than rendering flower-sweet kindness to existing friends is swiftly winning over and uniting those who stand estranged."
+            },
+            {
+                kuralNumber: 680,
+                line1: "புலஞ்சிறியோர் நெஞ்சுலைதல் கூசி மலர்போல்",
+                line2: "வலியார்தாள் வாய்த்திடின் சார்பு.",
+                tamilPorul:
+                    "கோடைப் புயற்காற்றில் தனித்த மெல்லிதழ் மலராய்ச் சிதறாமல், உறுதியான நெடுங்கிளையைச் சார்ந்து தாழ்ந்து தொங்கும் சரக்கொன்றை மலரைப் போல, புலஞ்சிறியோர் தம் குடிகளின் நெஞ்சுலைதல் நேருமோ எனக் கூசி, தகுந்த வாய்ப்பு வாய்த்திடின் வலியார்தாள் பணிந்து சார்பு கொள்வர்.",
+                meaning:
+                    "Hanging gracefully bowed in unified cascades from a strong overarching woody limb rather than standing isolated and fragile before scorching summer gales, the Golden Shower flower secures its delicate core through wise alignment. Rulers of small domains, shrinking from panic and unrest in their subjects' hearts, will humbly take refuge with a stronger power whenever an opening arises."
+            }
+        ]
     }
 
 ];
